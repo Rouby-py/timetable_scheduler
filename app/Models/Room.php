@@ -2,11 +2,14 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Room extends Model
 {
+    use HasFactory;
+
     protected $table = 'rooms';
     protected $primaryKey = 'room_id';
 
@@ -18,9 +21,8 @@ class Room extends Model
 
     protected $fillable = ['room_id','room_type','room_capacity'];
 
-    public function timetable(): BelongsTo
-
+    public function timetable(): HasMany
     {
-        return $this->belongsTo(Timetable::class,'room_id','room_id');
+        return $this->hasMany(Timetable::class, 'room_id', 'room_id');
     }
 }

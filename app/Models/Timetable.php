@@ -3,7 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\HasOne;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Timetable extends Model
 {
@@ -12,23 +12,29 @@ class Timetable extends Model
 
     public $timestamps = false;
 
-    protected $fillable = ['day', 'start_time', 'end_time', 'level', 'room_id', 'course_id', 'instructor_id'];
+    protected $fillable = [
+        'day',
+        'start_time',
+        'end_time',
+        'level',
+        'room_id',
+        'course_id',
+        'instructor_id',
+        'session_type',
+    ];
 
-    public function instructor(): HasOne
-
+    public function instructor(): BelongsTo
     {
-        return $this->hasOne(Instructor::class, 'instructor_id', 'instructor_id');
+        return $this->belongsTo(Instructor::class, 'instructor_id', 'instructor_id');
     }
 
-    public function room(): HasOne
-
+    public function room(): BelongsTo
     {
-        return $this->hasOne(Room::class, 'room_id', 'room_id');
+        return $this->belongsTo(Room::class, 'room_id', 'room_id');
     }
 
-    public function course(): HasOne
-
+    public function course(): BelongsTo
     {
-        return $this->hasOne(Course::class, 'course_id', 'course_id');
+        return $this->belongsTo(Course::class, 'course_id', 'course_id');
     }
 }

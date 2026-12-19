@@ -60,3 +60,32 @@ it('checks a candidate against every value already assigned', function () {
         ->and($checker->isConsistent($assignment, assignmentValue('Sunday-09:00-10:30', 'R3', 'PROF1')))->toBeFalse()
         ->and($checker->isConsistent($assignment, assignmentValue('Sunday-09:00-10:30', 'R1', 'PROF2')))->toBeFalse();
 });
+
+/*
+ * REQ-13 decision-table extension (C4: same student level).
+ */
+
+it('rejects two sessions of the same level in the same slot', function () {
+    $first = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R1', 'instructor_id' => 'PROF1', 'level' => 1];
+    $second = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R2', 'instructor_id' => 'PROF2', 'level' => 1];
+
+    expect((new ConstraintChecker)->isConsistentPair($first, $second))->toBeFalse();
+});
+
+it('accepts sessions of different levels in the same slot', function () {
+    $first = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R1', 'instructor_id' => 'PROF1', 'level' => 1];
+    $second = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R2', 'instructor_id' => 'PROF2', 'level' => 2];
+
+    expect((new ConstraintChecker)->isConsistentPair($first, $second))->toBeTrue();
+});
+
+it('accepts same-slot sessions when a level is unknown', function (?int $firstLevel, ?int $secondLevel) {
+    $first = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R1', 'instructor_id' => 'PROF1', 'level' => $firstLevel];
+    $second = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R2', 'instructor_id' => 'PROF2', 'level' => $secondLevel];
+
+    expect((new ConstraintChecker)->isConsistentPair($first, $second))->toBeTrue();
+})->with([
+    'both unknown' => [null, null],
+    'first unknown' => [null, 1],
+    'second unknown' => [1, null],
+]);

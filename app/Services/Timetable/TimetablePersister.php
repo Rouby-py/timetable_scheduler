@@ -20,9 +20,8 @@ final class TimetablePersister
             Timetable::whereNotNull('course_id')->delete();
 
             foreach ($assignment as $courseId => $types) {
-                $level = $courseLevels[$courseId] ?? 1;
-
                 foreach ($types as $type => $value) {
+                    $level = $this->resolveLevel($value, $courseId, $courseLevels);
                     [$day, $startTime, $endTime] = explode('-', $value['slot']);
 
                     Timetable::create([

@@ -66,7 +66,7 @@ class TimetableController extends Controller
     {
         $startTime = microtime(true);
 
-        $domain = $this->domainBuilder->build(array_keys(self::COURSE_LEVELS), self::SLOTS);
+        $domain = $this->domainBuilder->build(array_keys(self::COURSE_LEVELS), self::SLOTS, self::COURSE_LEVELS);
 
         $variables = [];
         foreach ($domain as $courseId => $types) {

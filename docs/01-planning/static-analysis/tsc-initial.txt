@@ -1,0 +1,5 @@
+
+> types
+> tsc --noEmit
+
+resources/js/test/setup.ts(6,33): error TS2353: Object literal may only specify known properties, and 'onUnhandledRequest' does not exist in type 'PartialObjectDeep<SharedOptions, { recurseIntoArrays: false; allowUndefinedInNonTupleArrays: false; }>'.

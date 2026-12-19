@@ -1,0 +1,324 @@
+
+ RUN  v5.1.2 /Users/m/TimeTable
+
+ ✓ resources/js/components/__tests__/timetable-cell.test.tsx (3 tests) 31ms
+stderr | resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST3: transitions computing -> error on HTTP 500 failure
+AxiosError: Request failed with status code 500
+    at settle (file:///Users/m/TimeTable/node_modules/axios/lib/core/settle.js:19:12)
+    at XMLHttpRequest.onloadend (file:///Users/m/TimeTable/node_modules/axios/lib/adapters/xhr.js:153:9)
+    at XMLHttpRequest.invokeTheCallbackFunction (/Users/m/TimeTable/node_modules/jsdom/lib/generated/idl/EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.listener (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/create-event-accessor.js:68:32)
+    at innerInvokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:402:16)
+    at invokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:347:3)
+    at XMLHttpRequestImpl._dispatch (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:296:9)
+    at fireAnEvent (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/events.js:16:21)
+    at /Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/xhr/XMLHttpRequest-impl.js:877:11
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Axios.request (file:///Users/m/TimeTable/node_modules/axios/lib/core/Axios.js:83:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.generateTimetable (/Users/m/TimeTable/resources/js/hooks/use-timetable.ts:99:24)
+    at /Users/m/TimeTable/resources/js/hooks/__tests__/use-timetable.test.ts:91:13 {
+  isAxiosError: true,
+  code: 'ERR_BAD_RESPONSE',
+  config: [Object: null prototype] {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false,
+      legacyInterceptorReqResOrdering: true,
+      advertiseZstdAcceptEncoding: false,
+      validateStatusUndefinedResolves: true,
+      encodeBasicAuthUsername: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined
+    },
+    method: 'get',
+    url: '/generate-timetable',
+    allowAbsoluteUrls: true,
+    data: undefined
+  },
+  request: XMLHttpRequest {
+    send: [Function (anonymous)],
+    Symbol(SameObject caches): [Object: null prototype] { upload: XMLHttpRequestUpload {} }
+  },
+  response: {
+    data: { message: 'Server error' },
+    status: 500,
+    statusText: 'Internal Server Error',
+    headers: Object [AxiosHeaders] {
+      'content-type': 'application/json',
+      'content-length': '26'
+    },
+    config: [Object: null prototype] {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: [Function: validateStatus],
+      headers: [Object [AxiosHeaders]],
+      method: 'get',
+      url: '/generate-timetable',
+      allowAbsoluteUrls: true,
+      data: undefined
+    },
+    request: XMLHttpRequest {
+      send: [Function (anonymous)],
+      Symbol(SameObject caches): [Object: null prototype]
+    },
+    duration: 2
+  },
+  status: 500
+}
+
+stderr | resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST4: recovers from error -> computing -> completed on retry
+AxiosError: Request failed with status code 500
+    at settle (file:///Users/m/TimeTable/node_modules/axios/lib/core/settle.js:19:12)
+    at XMLHttpRequest.onloadend (file:///Users/m/TimeTable/node_modules/axios/lib/adapters/xhr.js:153:9)
+    at XMLHttpRequest.invokeTheCallbackFunction (/Users/m/TimeTable/node_modules/jsdom/lib/generated/idl/EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.listener (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/create-event-accessor.js:68:32)
+    at innerInvokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:402:16)
+    at invokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:347:3)
+    at XMLHttpRequestImpl._dispatch (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:296:9)
+    at fireAnEvent (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/events.js:16:21)
+    at /Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/xhr/XMLHttpRequest-impl.js:877:11
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Axios.request (file:///Users/m/TimeTable/node_modules/axios/lib/core/Axios.js:83:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at fetchTimetable (/Users/m/TimeTable/resources/js/hooks/use-timetable.ts:81:24) {
+  isAxiosError: true,
+  code: 'ERR_BAD_RESPONSE',
+  config: [Object: null prototype] {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false,
+      legacyInterceptorReqResOrdering: true,
+      advertiseZstdAcceptEncoding: false,
+      validateStatusUndefinedResolves: true,
+      encodeBasicAuthUsername: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined
+    },
+    method: 'get',
+    url: '/getAssignment',
+    allowAbsoluteUrls: true,
+    data: undefined
+  },
+  request: XMLHttpRequest {
+    send: [Function (anonymous)],
+    Symbol(SameObject caches): [Object: null prototype] { upload: XMLHttpRequestUpload {} }
+  },
+  response: {
+    data: '',
+    status: 500,
+    statusText: 'Internal Server Error',
+    headers: Object [AxiosHeaders] {},
+    config: [Object: null prototype] {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: [Function: validateStatus],
+      headers: [Object [AxiosHeaders]],
+      method: 'get',
+      url: '/getAssignment',
+      allowAbsoluteUrls: true,
+      data: undefined
+    },
+    request: XMLHttpRequest {
+      send: [Function (anonymous)],
+      Symbol(SameObject caches): [Object: null prototype]
+    },
+    duration: 6
+  },
+  status: 500
+}
+
+stderr | resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST4: recovers from error -> computing -> completed on retry
+AxiosError: Request failed with status code 500
+    at settle (file:///Users/m/TimeTable/node_modules/axios/lib/core/settle.js:19:12)
+    at XMLHttpRequest.onloadend (file:///Users/m/TimeTable/node_modules/axios/lib/adapters/xhr.js:153:9)
+    at XMLHttpRequest.invokeTheCallbackFunction (/Users/m/TimeTable/node_modules/jsdom/lib/generated/idl/EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.listener (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/create-event-accessor.js:68:32)
+    at innerInvokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:402:16)
+    at invokeEventListeners (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:347:3)
+    at XMLHttpRequestImpl._dispatch (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:296:9)
+    at fireAnEvent (/Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/helpers/events.js:16:21)
+    at /Users/m/TimeTable/node_modules/jsdom/lib/jsdom/living/xhr/XMLHttpRequest-impl.js:877:11
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Axios.request (file:///Users/m/TimeTable/node_modules/axios/lib/core/Axios.js:83:43)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.generateTimetable (/Users/m/TimeTable/resources/js/hooks/use-timetable.ts:99:24)
+    at /Users/m/TimeTable/resources/js/hooks/__tests__/use-timetable.test.ts:125:13 {
+  isAxiosError: true,
+  code: 'ERR_BAD_RESPONSE',
+  config: [Object: null prototype] {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false,
+      legacyInterceptorReqResOrdering: true,
+      advertiseZstdAcceptEncoding: false,
+      validateStatusUndefinedResolves: true,
+      encodeBasicAuthUsername: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined
+    },
+    method: 'get',
+    url: '/generate-timetable',
+    allowAbsoluteUrls: true,
+    data: undefined
+  },
+  request: XMLHttpRequest {
+    send: [Function (anonymous)],
+    Symbol(SameObject caches): [Object: null prototype] { upload: XMLHttpRequestUpload {} }
+  },
+  response: {
+    data: { message: 'Boom' },
+    status: 500,
+    statusText: 'Internal Server Error',
+    headers: Object [AxiosHeaders] {
+      'content-type': 'application/json',
+      'content-length': '18'
+    },
+    config: [Object: null prototype] {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: [Function: validateStatus],
+      headers: [Object [AxiosHeaders]],
+      method: 'get',
+      url: '/generate-timetable',
+      allowAbsoluteUrls: true,
+      data: undefined
+    },
+    request: XMLHttpRequest {
+      send: [Function (anonymous)],
+      Symbol(SameObject caches): [Object: null prototype]
+    },
+    duration: 3
+  },
+  status: 500
+}
+
+stderr | resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST8: falls back to fetchTimetable when localStorage contains corrupt JSON
+Failed to parse cached timetable data SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at /Users/m/TimeTable/resources/js/hooks/use-timetable.ts:46:33
+    at Object.react_stack_bottom_frame (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:25989:20)
+    at runWithFiberInDEV (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+    at commitHookEffectListMount (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:13249:29)
+    at commitHookPassiveMountEffects (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:13336:11)
+    at commitPassiveMountOnFiber (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:15484:13)
+    at recursivelyTraversePassiveMountEffects (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:15439:11)
+    at commitPassiveMountOnFiber (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:15519:11)
+    at flushPassiveEffects (/Users/m/TimeTable/node_modules/react-dom/cjs/react-dom-client.development.js:18432:9)
+
+ ❯ resources/js/hooks/__tests__/use-timetable.test.ts (7 tests | 2 failed) 429ms
+   ❯ useTimetable state transitions (ST1–ST9) (7)
+     ✓ ST1 & ST2: transitions computing -> completed on successful generateTimetable() 134ms
+     ✓ ST3: transitions computing -> error on HTTP 500 failure 60ms
+     ✓ ST4: recovers from error -> computing -> completed on retry 60ms
+     ✓ ST6: allows re-generating from completed -> computing -> completed 56ms
+     × ST7: hydrates cached payload from localStorage and preserves original timestamp 5ms
+     ✓ ST8: falls back to fetchTimetable when localStorage contains corrupt JSON 55ms
+     × ST9: does not cache empty or failed responses in localStorage 54ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST7: hydrates cached payload from localStorage and preserves original timestamp
+AssertionError: expected '2026-12-19T21:51:12.729Z' to be '2025-01-01T10:00:00.000Z' // Object.is equality
+
+Expected: "2025-01-01T10:00:00.000Z"
+Received: "2026-12-19T21:51:12.729Z"
+
+ ❯ resources/js/hooks/__tests__/use-timetable.test.ts:180:62
+    178|             'B07.G.01',
+    179|         );
+    180|         expect(result.current.lastComputedAt?.toISOString()).toBe(oldT…
+       |                                                              ^
+    181|         expect(localStorage.getItem('timetableLastComputed')).toBe(
+    182|             oldTimestamp,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  resources/js/hooks/__tests__/use-timetable.test.ts > useTimetable state transitions (ST1–ST9) > ST9: does not cache empty or failed responses in localStorage
+AssertionError: expected '[]' to be null
+
+- Expected:
+null
+
++ Received:
+"[]"
+
+ ❯ resources/js/hooks/__tests__/use-timetable.test.ts:212:55
+    210|         await waitFor(() => expect(result.current.loading).toBe(false)…
+    211|
+    212|         expect(localStorage.getItem('timetableData')).toBeNull();
+       |                                                       ^
+    213|     });
+    214| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  2 failed | 8 passed (10)
+   Start at  23:51:11
+   Duration  1.10s (environment 44%, tests 30%, setup 15%, transform 6%, import 4%, worker 1%)
+

@@ -28,6 +28,13 @@ final class ConstraintChecker
             return false; // REQ-06
         }
 
+        $firstLevel = $first['level'] ?? null;
+        $secondLevel = $second['level'] ?? null;
+
+        if ($firstLevel !== null && $secondLevel !== null && $firstLevel === $secondLevel) {
+            return false; // REQ-13
+        }
+
         return $first['room_id'] !== $second['room_id']; // REQ-07
     }
 

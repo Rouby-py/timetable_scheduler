@@ -38,4 +38,13 @@ final class TimetablePersister
             }
         });
     }
+
+    /**
+     * @param  array<string, mixed>  $value
+     * @param  array<string, int>  $courseLevels
+     */
+    private function resolveLevel(array $value, string $courseId, array $courseLevels): int
+    {
+        return $value['level'] ?? $courseLevels[$courseId] ?? 1;
+    }
 }

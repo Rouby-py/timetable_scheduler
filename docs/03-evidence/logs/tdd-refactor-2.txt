@@ -1,0 +1,20 @@
+
+   PASS  Tests\Integration\DomainBuilderTest
+  ✓ it builds type-specific domains from rooms and qualified instructor… 0.13s  
+  ✓ it falls back to a null instructor when no qualified instructor mat… 0.01s  
+  ✓ it produces an empty domain when no room matches the session type    0.01s  
+  ✓ it creates one variable per comma-separated session type             0.01s  
+  ✓ it attaches the course level to every domain value                   0.01s  
+
+   PASS  Tests\Integration\ModelRelationshipsTest
+  ✓ it exposes belongsTo relations from a timetable row                  0.01s  
+  ✓ it exposes hasMany timetable relations from the academic models      0.01s  
+
+   PASS  Tests\Integration\TimetablePersisterTest
+  ✓ it replaces scheduled rows and stores level and session type         0.01s  
+  ✓ it keeps placeholder rows whose course_id is null                    0.01s  
+  ✓ it rolls back the whole write when an insert fails                   0.01s  
+
+  Tests:    10 passed (29 assertions)
+  Duration: 0.25s
+

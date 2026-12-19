@@ -49,31 +49,47 @@ final class DomainBuilder
                     fn ($instructor) => str_starts_with($instructor->instructor_id, $prefix),
                 );
 
-                foreach ($slots as $slot) {
-                    foreach ($rooms as $room) {
-                        if ($instructors->isNotEmpty()) {
-                            foreach ($instructors as $instructor) {
-                                $domain[$course->course_id][$type][] = [
-                                    'slot' => $slot,
-                                    'room_id' => $room->room_id,
-                                    'instructor_id' => $instructor->instructor_id,
-                                    'level' => $level,
-                                ];
-                            }
-                        } else {
-                            // Legacy fallback: session without a qualified instructor.
-                            $domain[$course->course_id][$type][] = [
-                                'slot' => $slot,
-                                'room_id' => $room->room_id,
-                                'instructor_id' => null,
-                                'level' => $level,
-                            ];
-                        }
-                    }
-                }
+                $domain[$course->course_id][$type] = $this->buildValues($slots, $rooms, $instructors, $level);
             }
         }
 
         return $domain;
+    }
+
+    /**
+     * @param  array<int, string>  $slots
+     * @param  iterable<int, Room>  $rooms
+     * @param  iterable<int, \App\Models\Instructor>  $instructors
+     * @return array<int, array{slot: string, room_id: string, instructor_id: string|null, level: int|null}>
+     */
+    private function buildValues(array $slots, iterable $rooms, iterable $instructors, ?int $level): array
+    {
+        $values = [];
+        $hasInstructor = $instructors->isNotEmpty();
+
+        foreach ($slots as $slot) {
+            foreach ($rooms as $room) {
+                if ($hasInstructor) {
+                    foreach ($instructors as $instructor) {
+                        $values[] = [
+                            'slot' => $slot,
+                            'room_id' => $room->room_id,
+                            'instructor_id' => $instructor->instructor_id,
+                            'level' => $level,
+                        ];
+                    }
+                } else {
+                    // Legacy fallback: session without a qualified instructor.
+                    $values[] = [
+                        'slot' => $slot,
+                        'room_id' => $room->room_id,
+                        'instructor_id' => null,
+                        'level' => $level,
+                    ];
+                }
+            }
+        }
+
+        return $values;
     }
 }

@@ -32,6 +32,20 @@ it('generates and persists a conflict-free timetable', function () {
 
     expect($instructorClashes)->toBeEmpty()
         ->and($roomClashes)->toBeEmpty();
+
+    // REQ-02: every persisted session uses one of the 20 weekly slots.
+    $validDays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'];
+    $validBlocks = [
+        ['09:00', '10:30'],
+        ['10:45', '12:15'],
+        ['12:30', '14:00'],
+        ['14:15', '15:45'],
+    ];
+
+    foreach ($rows as $row) {
+        expect($validDays)->toContain($row->day)
+            ->and($validBlocks)->toContain([$row->start_time, $row->end_time]);
+    }
 });
 
 it('is idempotent: regenerating replaces the previous schedule', function () {

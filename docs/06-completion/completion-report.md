@@ -52,6 +52,9 @@ Open High defects: **DEF-07** (state-mutating `GET /generate-timetable` without 
 - No PHPStan report locally (network timeout); CI is configured to run Larastan.
 - PHPUnit/CI runs are local equivalents; the GitHub Actions green/red pages are pending a push.
 - Security testing is a review, not a penetration test.
+- BDD: `features/level_clash.feature` documents the three Given-When-Then scenarios, but Behat
+  could not be installed (network); the executable equivalents are the Pest acceptance tests
+  `tests/Acceptance/LevelClashAcceptanceTest.php`.
 
 ## 5. Exit criteria check (from `docs/01-planning/test-plan.md`)
 

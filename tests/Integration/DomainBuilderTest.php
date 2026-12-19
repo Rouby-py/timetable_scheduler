@@ -94,3 +94,26 @@ it('creates one variable per comma-separated session type', function () {
 
     expect(array_keys($domain['CSC114']))->toBe(['Lecture', 'Lab']);
 });
+
+it('attaches the course level to every domain value', function () {
+    $course = Course::factory()->create([
+        'course_id' => 'CSC111',
+        'course_type' => 'Lecture',
+    ]);
+    $professor = Instructor::factory()->professor()->create();
+    $course->qualifiedInstructors()->attach($professor->instructor_id);
+
+    Room::factory()->largeClassroom(50)->create(['room_id' => 'LARGE']);
+
+    $domain = (new DomainBuilder(new RoomFilter))->build(
+        ['CSC111'],
+        ['Sunday-09:00-10:30'],
+        ['CSC111' => 1],
+    );
+
+    expect($domain['CSC111']['Lecture'])->not->toBeEmpty();
+
+    foreach ($domain['CSC111']['Lecture'] as $value) {
+        expect($value['level'])->toBe(1);
+    }
+});

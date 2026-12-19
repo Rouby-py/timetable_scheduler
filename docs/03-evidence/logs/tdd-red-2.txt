@@ -1,0 +1,25 @@
+
+   FAIL  Tests\Integration\DomainBuilderTest
+  ✓ it builds type-specific domains from rooms and qualified instructor… 0.14s  
+  ✓ it falls back to a null instructor when no qualified instructor mat… 0.01s  
+  ✓ it produces an empty domain when no room matches the session type    0.01s  
+  ✓ it creates one variable per comma-separated session type             0.01s  
+  ⨯ it attaches the course level to every domain value                   0.01s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Integration\DomainBuilderTest > it attaches…  ErrorException   
+  Undefined array key "level"
+
+  at tests/Integration/DomainBuilderTest.php:117
+    113▕ 
+    114▕     expect($domain['CSC111']['Lecture'])->not->toBeEmpty();
+    115▕ 
+    116▕     foreach ($domain['CSC111']['Lecture'] as $value) {
+  ➜ 117▕         expect($value['level'])->toBe(1);
+    118▕     }
+    119▕ });
+    120▕
+
+
+  Tests:    1 failed, 4 passed (12 assertions)
+  Duration: 0.21s
+

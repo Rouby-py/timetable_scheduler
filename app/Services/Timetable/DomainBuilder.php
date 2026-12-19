@@ -16,9 +16,10 @@ final class DomainBuilder
     /**
      * @param  array<int, string>  $courseIds
      * @param  array<int, string>  $slots
-     * @return array<string, array<string, array<int, array{slot: string, room_id: string, instructor_id: string|null}>>>
+     * @param  array<string, int>  $courseLevels
+     * @return array<string, array<string, array<int, array{slot: string, room_id: string, instructor_id: string|null, level: int|null}>>>
      */
-    public function build(array $courseIds, array $slots): array
+    public function build(array $courseIds, array $slots, array $courseLevels = []): array
     {
         $courses = Course::with('qualifiedInstructors')
             ->whereIn('course_id', $courseIds)
@@ -33,6 +34,7 @@ final class DomainBuilder
 
             foreach ($types as $type) {
                 $domain[$course->course_id][$type] = [];
+                $level = $courseLevels[$course->course_id] ?? null;
 
                 $rooms = $allRooms->filter(
                     fn (Room $room) => $this->roomFilter->isEligible(
@@ -55,6 +57,7 @@ final class DomainBuilder
                                     'slot' => $slot,
                                     'room_id' => $room->room_id,
                                     'instructor_id' => $instructor->instructor_id,
+                                    'level' => $level,
                                 ];
                             }
                         } else {
@@ -63,6 +66,7 @@ final class DomainBuilder
                                 'slot' => $slot,
                                 'room_id' => $room->room_id,
                                 'instructor_id' => null,
+                                'level' => $level,
                             ];
                         }
                     }

@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSC411 V&amp;V Completion Report — timetable_scheduler</title>
+<style>
+  :root {
+    --ink: #14201f;
+    --muted: #5b6b69;
+    --line: #dbe5e3;
+    --paper: #ffffff;
+    --wash: #f4faf8;
+    --brand: #0f766e;
+    --brand-2: #115e59;
+    --accent: #b45309;
+    --bad: #b91c1c;
+    --good: #15803d;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(16, 40, 36, .06), 0 8px 24px rgba(16, 40, 36, .06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--wash);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--brand); }
+  code, .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+    background: #eef5f3;
+    border: 1px solid #dce9e6;
+    border-radius: 6px;
+    padding: .1em .35em;
+    white-space: nowrap;
+  }
+  header.hero {
+    background: linear-gradient(135deg, #0b3d39 0%, #0f766e 55%, #14958a 100%);
+    color: #ecfdf9;
+    padding: 64px 28px 56px;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 12px; opacity: .85; margin: 0 0 10px; }
+  header.hero h1 { font-size: clamp(30px, 4.5vw, 48px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -.02em; }
+  header.hero .subtitle { font-size: clamp(16px, 2vw, 20px); margin: 0 0 26px; opacity: .92; max-width: 760px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+  .badge {
+    border: 1px solid rgba(236, 253, 249, .35);
+    background: rgba(255, 255, 255, .08);
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+  nav.toc {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(8px);
+    overflow-x: auto;
+  }
+  nav.toc .wrap { display: flex; gap: 4px; padding: 8px 16px; }
+  nav.toc a {
+    color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 7px 10px; border-radius: 8px; white-space: nowrap;
+  }
+  nav.toc a:hover { background: var(--wash); color: var(--brand); }
+  main { padding: 40px 20px 80px; }
+  section.block {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 30px 30px 26px;
+    margin: 0 0 26px;
+    scroll-margin-top: 70px;
+  }
+  .section-head { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
+  .letter {
+    flex: none; width: 42px; height: 42px; border-radius: 11px;
+    display: grid; place-items: center;
+    background: var(--brand); color: white; font-weight: 800; font-size: 20px;
+  }
+  h2 { font-size: 24px; margin: 0; letter-spacing: -.01em; }
+  .what-pdf {
+    color: var(--muted); font-size: 14px; margin: 10px 0 22px;
+    padding: 12px 16px; background: var(--wash); border-left: 3px solid var(--brand);
+    border-radius: 0 8px 8px 0;
+  }
+  .what-pdf strong { color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+  .card {
+    border: 1px solid var(--line); border-radius: 11px; padding: 16px 17px; background: #fbfdfc;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .09em; color: var(--brand-2); }
+  .card p { margin: 0 0 8px; font-size: 14.5px; }
+  .card ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
+  .card li { margin: 3px 0; }
+  .card.evidence { background: #fffdf7; border-color: #f0e2c6; }
+  .card.evidence h3 { color: var(--accent); }
+  .card.result { background: #f6fbf7; border-color: #d6ead9; }
+  .card.result h3 { color: var(--good); }
+  .tag {
+    display: inline-block; font-size: 12px; font-weight: 700; border-radius: 999px;
+    padding: 2px 9px; margin: 0 4px 4px 0;
+  }
+  .tag.good { background: #dcfce7; color: #166534; }
+  .tag.bad { background: #fee2e2; color: #991b1b; }
+  .tag.warn { background: #fef3c7; color: #92400e; }
+  .tag.info { background: #dbeafe; color: #1e40af; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 6px 0 2px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: var(--wash); }
+  tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  figure { margin: 18px 0 4px; }
+  figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; background: white; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 20px 0 6px; }
+  .kpi { border: 1px solid var(--line); border-radius: 11px; padding: 14px 16px; background: #fbfdfc; }
+  .kpi b { display: block; font-size: 26px; line-height: 1.1; color: var(--brand-2); font-variant-numeric: tabular-nums; }
+  .kpi span { font-size: 12.5px; color: var(--muted); }
+  .callout {
+    border-radius: 10px; padding: 13px 16px; font-size: 14.5px; margin: 16px 0 0;
+    background: #fffbeb; border: 1px solid #fde68a;
+  }
+  .callout.info { background: #eff6ff; border-color: #bfdbfe; }
+  .callout.bad { background: #fef2f2; border-color: #fecaca; }
+  pre {
+    background: #0f1f1d; color: #d8f3ee; border-radius: 10px; padding: 15px 17px;
+    overflow-x: auto; font-size: 13px; line-height: 1.55;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  pre .c { color: #7faaa4; }
+  .timeline { list-style: none; margin: 8px 0 0; padding: 0; }
+  .timeline li { position: relative; padding: 7px 0 7px 24px; border-left: 2px solid var(--line); margin-left: 6px; font-size: 14px; }
+  .timeline li::before {
+    content: ""; position: absolute; left: -7px; top: 15px; width: 12px; height: 12px;
+    border-radius: 50%; background: var(--brand); border: 2px solid white;
+  }
+  .timeline li.red::before { background: var(--bad); }
+  .timeline li.green::before { background: var(--good); }
+  .timeline li.refactor::before { background: var(--accent); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } section.block { padding: 22px 18px; } }
+  footer { padding: 30px 20px 60px; color: var(--muted); font-size: 13.5px; text-align: center; }
+  @media print {
+    nav.toc { display: none; }
+    body { background: white; }
+    section.block { box-shadow: none; break-inside: avoid; }
+    header.hero { background: #0f766e !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">CSC411 · Software Verification &amp; Validation · Term Project</p>
+    <h1>Timetable Scheduler V&amp;V</h1>
+    <p class="subtitle">
+      How the whole project was completed: from planning and static review to black-box design,
+      automated tests, load testing, test-first development, defect management, CI and the final
+      release recommendation.
+    </p>
+    <div class="badges">
+      <span class="badge">118 PHP tests · 482 assertions</span>
+      <span class="badge">10 frontend tests</span>
+      <span class="badge">13 requirements traced</span>
+      <span class="badge">17 defects logged</span>
+      <span class="badge">3 TDD cycles</span>
+      <span class="badge">9 load-test runs</span>
+      <span class="badge">Recommendation: No-Go for production</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <div class="wrap">
+    <a href="#sut">System under test</a>
+    <a href="#a">A · Planning</a>
+    <a href="#b">B · Static</a>
+    <a href="#c">C · Design</a>
+    <a href="#d">D · Levels &amp; performance</a>
+    <a href="#e">E · Test-first</a>
+    <a href="#f">F · Defects</a>
+    <a href="#g">G · CI</a>
+    <a href="#h">H · Completion</a>
+    <a href="#submission">Submission</a>
+    <a href="#demo">Demo script</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- SUT -->
+  <section class="block" id="sut">
+    <div class="section-head"><span class="letter">S</span><h2>System under test</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> pick an existing system with at least five functional features,
+      three interacting modules, bounded inputs, a multi-condition rule, a workflow with states, and the
+      ability to run it, inspect its code and reset its data. Document expected behavior before testing.
+    </p>
+    <div class="two-col">
+      <div>
+        <div class="card">
+          <h3>The system</h3>
+          <p><strong>timetable_scheduler</strong> is a Laravel 12 + Inertia + React 19 application that
+          generates a university timetable with a constraint-satisfaction (CSP) backtracking solver and
+          stores it in SQLite.</p>
+          <ul>
+            <li>Five features: generate, view, retrieve, persist, cache/loading states</li>
+            <li>Three modules: data layer ⇄ CSP solver ⇄ UI/API</li>
+            <li>Bounded inputs: room capacity (25), level (1–4), 20 weekly slots</li>
+            <li>Multi-condition rule: room and instructor choice by session type, no clashes</li>
+            <li>Workflow states: <span class="mono">idle → computing → completed / error</span></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Architecture and data flow</h3>
+          <p><span class="mono">React UI → useTimetable hook → routes/web.php → TimetableController</span></p>
+          <p><span class="mono">→ DomainBuilder / ConstraintChecker / TimetableSolver / TimetablePersister</span></p>
+          <p><span class="mono">→ Eloquent models → SQLite</span></p>
+          <p>The full diagram is in <span class="mono">docs/01-planning/architecture.md</span> and
+          <span class="mono">PROJECT_OVERVIEW.md</span>.</p>
+        </div>
+        <div class="card evidence" style="margin-top:14px">
+          <h3>Evidence</h3>
+          <p><span class="mono">docs/01-planning/requirements.md</span> — REQ-01 … REQ-13</p>
+          <p><span class="mono">docs/01-planning/architecture.md</span></p>
+          <p>Resettable data: <span class="mono">php artisan migrate:fresh --seed</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A -->
+  <section class="block" id="a">
+    <div class="section-head"><span class="letter">A</span><h2>Planning and risk analysis</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> a test plan with objectives, scope, exclusions, environment, tools,
+      responsibilities, schedule and entry/exit criteria, plus at least 10 meaningful risks with
+      likelihood, impact, priority and a testing response.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>What we did</h3>
+        <ul>
+          <li>Wrote a full test plan (9 sections) with an explicit exclusion list and justification.</li>
+          <li>Numbered 13 requirements (REQ-01 … REQ-13) as the baseline for every later activity.</li>
+          <li>Registered 12 risks (R1–R12), scored <span class="mono">priority = likelihood × impact</span>, each with a testing response.</li>
+          <li>Defined entry criteria (builds, DB resets) and exit criteria (≥90% pass, zero Critical, coverage target).</li>
+        </ul>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/01-planning/test-plan.md</span></p>
+        <p><span class="mono">docs/01-planning/risk-register.md</span></p>
+        <p><span class="mono">docs/01-planning/requirements.md</span></p>
+        <p><span class="mono">docs/01-planning/architecture.md</span></p>
+      </div>
+      <div class="card result">
+        <h3>Talking point</h3>
+        <p>The highest risk, R1 (same-level clashes, priority 25), turned out to be a real Critical defect.
+        Risk-based prioritization is what put the level constraint on the test agenda in the first place.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="block" id="b">
+    <div class="section-head"><span class="letter">B</span><h2>Static testing</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> review requirements for ambiguities, contradictions, missing or
+      untestable rules; run a static analysis tool on the source; record findings with locations and
+      explanations; distinguish genuine issues from irrelevant warnings.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Requirements review</h3>
+        <p>13 findings (RR-01 … RR-13), for example:</p>
+        <ul>
+          <li><strong>Ambiguity:</strong> why is a <span class="mono">NULL</span> room capacity treated as “large” for Lectures?</li>
+          <li><strong>Missing:</strong> no rule for the “no solution” case or for <span class="mono">null</span> instructors.</li>
+          <li><strong>Contradiction:</strong> the UI showed 5 time rows while the backend generates 4.</li>
+          <li><strong>Untestable:</strong> “the system should be fast” with no metric.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Static tools</h3>
+        <table>
+          <tr><th>Tool</th><th>Result</th></tr>
+          <tr><td>ESLint</td><td><span class="tag good">Pass</span> after fixes</td></tr>
+          <tr><td>TypeScript <span class="mono">tsc</span></td><td><span class="tag good">Pass</span> after fixes</td></tr>
+          <tr><td>Laravel Pint</td><td><span class="tag good">0 changes</span></td></tr>
+          <tr><td>PHPStan / Larastan</td><td><span class="tag warn">Configured; local install blocked by network</span></td></tr>
+        </table>
+      </div>
+      <div class="card evidence">
+        <h3>Genuine vs irrelevant</h3>
+        <ul>
+          <li><span class="tag bad">Genuine</span> unused <span class="mono">getCourseColor()</span> → dead code removed.</li>
+          <li><span class="tag bad">Genuine</span> MSW v3 renamed an option → <span class="mono">onUnhandledFrame</span>.</li>
+          <li><span class="tag bad">Genuine</span> <span class="mono">shdow-md</span> Tailwind typo (invisible to ESLint) → <span class="mono">shadow-md</span>.</li>
+          <li><span class="tag info">Irrelevant</span> 4 310 ESLint messages from the Python <span class="mono">.venv</span> → excluded.</li>
+        </ul>
+        <p style="margin-top:8px"><span class="mono">docs/01-planning/static-analysis/triage.md</span></p>
+      </div>
+    </div>
+    <div class="callout info">
+      <strong>Key message:</strong> static analysis found style and type problems, but it did <em>not</em> find
+      the Critical level-clash defect. That is why requirements-based black-box design and acceptance testing
+      come next.
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="block" id="c">
+    <div class="section-head"><span class="letter">C</span><h2>Test design</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> derive black-box tests from requirements before inspecting the
+      implementation: equivalence partitioning on ≥2 inputs, boundary value analysis on 2 bounded inputs, a
+      decision table with ≥3 conditions, and a state-transition model with ≥3 states. For white-box, pick two
+      business-logic functions, measure coverage, find gaps, add tests, measure again, and explain what
+      remains uncovered.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Black-box techniques</h3>
+        <ul>
+          <li><strong>EP (3 inputs):</strong> <span class="mono">room_capacity</span> (NULL / 1–25 / &gt;25 / ≤0),
+          <span class="mono">session_type</span> (Lecture / Tutorial / Lab / unknown), instructor-id prefix.</li>
+          <li><strong>BVA:</strong> capacity around 25 (24, 25, 26, NULL) and <span class="mono">level</span>
+          around 1–4 (0, 1, 4, 5, “abc”).</li>
+          <li><strong>Decision table:</strong> 7 base rules (slot, instructor, room) + extended rules with
+          condition C4 “same level”.</li>
+          <li><strong>State model:</strong> ST1–ST9 for the hook, including warm cache, corrupt cache and empty response.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>White-box targets</h3>
+        <ul>
+          <li><span class="mono">ConstraintChecker::isConsistentPair</span> — branch-heavy: null instructors,
+          room conflict, level conflict.</li>
+          <li><span class="mono">DomainBuilder::build</span> — Lecture / Tutorial / Lab branches plus the
+          null-instructor fallback and empty domain.</li>
+        </ul>
+        <p><strong>Coverage status:</strong> locally the PHP binary has no Xdebug/PCOV, so backend coverage is
+        produced only in CI (<span class="mono">--coverage --min=70</span>). This is documented, not invented.</p>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/02-test-design/ep-bva.md</span></p>
+        <p><span class="mono">docs/02-test-design/decision-table.md</span></p>
+        <p><span class="mono">docs/02-test-design/state-model.md</span></p>
+        <p><span class="mono">docs/02-test-design/test-cases.md</span></p>
+      </div>
+    </div>
+    <div class="callout">
+      <strong>“100% coverage does not prove correctness.”</strong> Example from this project: the full suite was
+      green while two Level-1 sessions could still share a time slot. Coverage measures executed lines, not
+      missing requirements. The same boundary argument applies to capacity: executing the
+      <span class="mono">&gt; 25</span> branch with 26 does not prove that exactly 25 behaves correctly.
+    </div>
+  </section>
+
+  <!-- D -->
+  <section class="block" id="d">
+    <div class="section-head"><span class="letter">D</span><h2>Test levels, types and performance</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> automate ≥10 component, ≥5 integration, ≥5 system and ≥3 acceptance
+      tests (parameterized cases count individually), and run a performance experiment with JMeter or Locust:
+      measurable criteria defined before execution, three justified load levels, repeated runs, and p95,
+      throughput, error rate and request count.
+    </p>
+    <div class="kpis">
+      <div class="kpi"><b>49</b><span>component tests (Pest)</span></div>
+      <div class="kpi"><b>13</b><span>integration tests</span></div>
+      <div class="kpi"><b>12</b><span>system tests</span></div>
+      <div class="kpi"><b>3</b><span>acceptance tests</span></div>
+      <div class="kpi"><b>10</b><span>frontend tests (Vitest)</span></div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div class="card">
+        <h3>What each level tests</h3>
+        <ul>
+          <li><strong>Component:</strong> room eligibility, decision-table rules, MRV/LCV/forward checking.</li>
+          <li><strong>Integration:</strong> DomainBuilder + models + DB, persister transaction rollback, relationships, dataset integrity.</li>
+          <li><strong>System:</strong> HTTP endpoints, persistence, idempotence, retrieval, level filter, slot validity.</li>
+          <li><strong>Acceptance:</strong> AT-01 same-level clashes, AT-02 no-solution response, AT-03 different levels may share.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <p><strong>Backend:</strong> Pest 4 + Laravel plugin (datasets for parameterized cases).</p>
+        <p><strong>Frontend:</strong> Vitest + Testing Library + MSW.</p>
+        <p><strong>Load:</strong> Locust (Python), CSV export, pandas + matplotlib for the summary.</p>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/03-evidence/logs/pest-final.txt</span></p>
+        <p><span class="mono">docs/04-performance/{locustfile.py, criteria.md, raw/, summary.csv, chart.png, interpretation.md}</span></p>
+      </div>
+    </div>
+
+    <h3 style="margin:26px 0 4px">Performance experiment (Locust, 3 levels × 3 runs)</h3>
+    <table>
+      <thead>
+        <tr><th>Users</th><th>Endpoint</th><th class="num">p95 (ms)</th><th class="num">Throughput (req/s)</th><th class="num">Error %</th><th>Criterion met?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>getAssignment</td><td class="num">21</td><td class="num">0.21</td><td class="num">0.00</td><td><span class="tag good">Yes (≤500 ms)</span></td></tr>
+        <tr><td>1</td><td>generate-timetable</td><td class="num">8 958</td><td class="num">0.06</td><td class="num">0.00</td><td><span class="tag bad">No (≤5 000 ms)</span></td></tr>
+        <tr><td>10</td><td>getAssignment</td><td class="num">24 749</td><td class="num">0.41</td><td class="num">0.00</td><td><span class="tag bad">No</span></td></tr>
+        <tr><td>10</td><td>generate-timetable</td><td class="num">25 257</td><td class="num">0.11</td><td class="num">0.00</td><td><span class="tag bad">No</span></td></tr>
+        <tr><td>30</td><td>getAssignment</td><td class="num">41 667</td><td class="num">0.63</td><td class="num">0.00</td><td><span class="tag bad">No</span></td></tr>
+        <tr><td>30</td><td>generate-timetable</td><td class="num">43 941</td><td class="num">0.11</td><td class="num">0.00</td><td><span class="tag bad">No</span></td></tr>
+      </tbody>
+    </table>
+    <figure>
+      <img src="docs/04-performance/chart.png" alt="Locust summary chart: p95 latency, throughput and error rate per load level">
+      <figcaption>Generated by <span class="mono">docs/04-performance/generate_chart.py</span> from the 9 raw Locust CSV runs.</figcaption>
+    </figure>
+    <div class="grid">
+      <div class="card result">
+        <h3>What the numbers mean</h3>
+        <p><strong>Error rate passed (0%)</strong>, but the generation latency and throughput criteria failed.
+        The read endpoint meets its 500 ms target only at one user.</p>
+        <p>The cause is head-of-line blocking: the ~9 s CPU-bound solver occupies the four PHP dev-server
+        workers, so fast reads queue behind it. Throughput at 10 users was 0.52 req/s against a ≥5 req/s
+        target.</p>
+      </div>
+      <div class="card">
+        <h3>Why this is a good result to present</h3>
+        <p>It is an honest, explained finding, not a hidden failure: criteria were written before the runs,
+        all 9 runs are kept, and the interpretation proposes concrete fixes (queue generation, more workers,
+        cache the last solution, optimize LCV).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- E -->
+  <section class="block" id="e">
+    <div class="section-head"><span class="letter">E</span><h2>Test-first development</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> implement one small new or changed feature using TDD with at least
+      three meaningful red–green–refactor cycles visible in Git, at least three ATDD acceptance cases defined
+      before implementation, and three executable BDD Given–When–Then scenarios.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>The feature: REQ-13</h3>
+        <p>Two sessions of the same student level must never share a time slot. This is a real gap: the solver only checked instructor and room.</p>
+        <p><strong>ATDD cases written first:</strong> AT-01 no same-level clash, AT-02 clear failure when no solution exists, AT-03 different levels may share.</p>
+      </div>
+      <div class="card">
+        <h3>BDD</h3>
+        <p><span class="mono">features/level_clash.feature</span> contains the three Given–When–Then scenarios.</p>
+        <p>Behat could not be installed on this network, so the executable equivalents are the Pest acceptance tests in <span class="mono">tests/Acceptance/LevelClashAcceptanceTest.php</span>. This is stated as a limitation in the completion report.</p>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/03-evidence/atdd-cases.md</span></p>
+        <p><span class="mono">docs/03-evidence/logs/tdd-red-*.txt / tdd-green-*.txt / tdd-refactor-*.txt</span></p>
+        <p><span class="mono">git log --oneline</span></p>
+      </div>
+    </div>
+
+    <h3 style="margin:24px 0 6px">Three cycles, visible in Git</h3>
+    <ol class="timeline">
+      <li class="red"><strong>RED</strong> <span class="mono">dec2ffd</span> test(red): same-level sessions in the same slot are rejected</li>
+      <li class="green"><strong>GREEN</strong> <span class="mono">b19f6a4</span> feat(green): add level check to ConstraintChecker</li>
+      <li class="refactor"><strong>REFACTOR</strong> <span class="mono">cd1f595</span> refactor: extract sharesStudentLevel() helper</li>
+      <li class="red"><strong>RED</strong> <span class="mono">392bac9</span> test(red): domain values carry the course level</li>
+      <li class="green"><strong>GREEN</strong> <span class="mono">188c3a9</span> feat(green): attach the course level to domain values</li>
+      <li class="refactor"><strong>REFACTOR</strong> <span class="mono">786ce65</span> refactor: extract buildValues() in DomainBuilder</li>
+      <li class="red"><strong>RED</strong> <span class="mono">28c0ae3</span> test(red): acceptance case for same-level slot clashes</li>
+      <li class="green"><strong>GREEN</strong> <span class="mono">575d6fa</span> feat(green): enforce the level constraint end to end</li>
+      <li class="refactor"><strong>REFACTOR</strong> <span class="mono">4b369a6</span> refactor: extract resolveLevel() in TimetablePersister</li>
+    </ol>
+    <div class="callout">
+      Each red step has a saved failing log, and each green/refactor step was re-run before committing. The
+      feature went from “no level in the model” to “level enforced in the checker, the domain and the HTTP
+      system test”.
+    </div>
+  </section>
+
+  <!-- F -->
+  <section class="block" id="f">
+    <div class="section-head"><span class="letter">F</span><h2>Defect management</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> report every genuine defect with ID, requirement/test reference,
+      environment, steps, expected/actual, severity, status and evidence; investigate the root cause of up to
+      three serious defects; verify fixes with confirmation testing and rerun regression tests.
+    </p>
+    <div class="kpis">
+      <div class="kpi"><b>17</b><span>defects logged</span></div>
+      <div class="kpi"><b>8</b><span>fixed and verified</span></div>
+      <div class="kpi"><b>0</b><span>open Critical</span></div>
+      <div class="kpi"><b>3</b><span>root-cause analyses</span></div>
+      <div class="kpi"><b>118</b><span>tests re-run after fixes</span></div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div class="card">
+        <h3>Root-cause analyses (3)</h3>
+        <ul>
+          <li><strong>DEF-01</strong> retrieval returned empty: in-memory solver state was treated as persistent state in a stateless HTTP request.</li>
+          <li><strong>DEF-02</strong> same-level clash: the level was never part of the CSP model, only written to the DB after solving.</li>
+          <li><strong>DEF-03/04</strong> hook caching: caching was a side effect of state, not of a successful response, so hydration overwrote the timestamp and <span class="mono">[]</span> was cached.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Confirmation + regression</h3>
+        <p>For each fixed defect the exposing test was re-run (confirmation) and then the whole suite was re-run (regression): 118 PHP tests + 10 frontend tests pass.</p>
+        <p>Open defects are listed with severity and justification, e.g. DEF-07 (unprotected mutating GET) and DEF-15 (generation performance).</p>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/05-defects/defect-register.md</span></p>
+        <p><span class="mono">docs/05-defects/root-cause/DEF-01.md</span></p>
+        <p><span class="mono">docs/05-defects/root-cause/DEF-02.md</span></p>
+        <p><span class="mono">docs/05-defects/root-cause/DEF-03-04.md</span></p>
+        <p><span class="mono">docs/05-defects/confirmation-regression.md</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- G -->
+  <section class="block" id="g">
+    <div class="section-head"><span class="letter">G</span><h2>Automation and CI</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> provide one command to run the automated functional suite, and CI that
+      installs dependencies, runs static analysis and executes the test stages on each push, stopping on
+      required-stage failure. Submit evidence of a successful run and a controlled failing run.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>One command</h3>
+        <pre>composer test:all</pre>
+        <p>Runs Unit → Integration → System → Acceptance. Individual stages:
+        <span class="mono">composer test:unit</span>,
+        <span class="mono">test:integration</span>,
+        <span class="mono">test:system</span>,
+        <span class="mono">test:acceptance</span>.</p>
+        <p>Frontend: <span class="mono">npx vitest run</span>.</p>
+      </div>
+      <div class="card">
+        <h3>CI pipeline</h3>
+        <p><span class="mono">.github/workflows/ci.yml</span> runs on every push/PR:</p>
+        <ul>
+          <li>install PHP 8.4 (+Xdebug) and Node 20, Composer and npm dependencies</li>
+          <li>build frontend assets</li>
+          <li>static analysis: Pint, Larastan, ESLint, tsc</li>
+          <li>reset DB, then Unit, Integration, System, Acceptance and Vitest</li>
+          <li>coverage gate <span class="mono">--min=70</span></li>
+        </ul>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="tag good">Green (local)</span> <span class="mono">docs/03-evidence/logs/pest-final.txt</span> (118 passed) and Vitest 10 passed.</p>
+        <p><span class="tag bad">Red</span> controlled failing runs: <span class="mono">tdd-red-1.txt</span>, <span class="mono">tdd-red-2.txt</span>, <span class="mono">tdd-red-3.txt</span>.</p>
+        <p><span class="tag warn">Remote</span> The branch is pushed to GitHub; the Actions green/red screenshots are the remaining capture step (<span class="mono">docs/03-evidence/ci-runs/README.md</span>).</p>
+      </div>
+    </div>
+    <div class="callout info">
+      GitHub Actions stops at the first failing step by default, which is exactly the “stop on required-stage
+      failure” requirement. Performance tests are deliberately outside CI (the brief allows it).
+    </div>
+  </section>
+
+  <!-- H -->
+  <section class="block" id="h">
+    <div class="section-head"><span class="letter">H</span><h2>Test completion</h2></div>
+    <p class="what-pdf">
+      <strong>The brief asks:</strong> maintain traceability from requirements to tests, results and defects;
+      summarize execution, coverage, open risks and limitations; give a justified go/no-go recommendation
+      and a short retrospective.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Traceability</h3>
+        <p>All 13 requirements map to test IDs, level, technique, result and defects in
+        <span class="mono">docs/02-test-design/traceability-matrix.md</span>. No requirement row is untested.</p>
+      </div>
+      <div class="card">
+        <h3>Execution summary</h3>
+        <p>118/118 PHP tests pass (482 assertions), 10/10 frontend tests pass. Zero open Critical defects.
+        Coverage is gated in CI; it could not be measured locally (no Xdebug/PCOV).</p>
+      </div>
+      <div class="card bad" style="background:#fef2f2;border-color:#fecaca">
+        <h3 style="color:#b91c1c">Recommendation: No-Go (production)</h3>
+        <p>Two High defects remain open: the unauthenticated state-mutating GET and the missed generation
+        latency/throughput criteria. Functional correctness in scope is supported by the green suite, so the
+        system is suitable for a course demo but not for real deployment.</p>
+      </div>
+      <div class="card evidence">
+        <h3>Evidence artifacts</h3>
+        <p><span class="mono">docs/06-completion/completion-report.md</span></p>
+        <p><span class="mono">docs/02-test-design/traceability-matrix.md</span></p>
+        <p><span class="mono">docs/reflections/member1.md</span> · <span class="mono">member2.md</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submission -->
+  <section class="block" id="submission">
+    <div class="section-head"><span class="letter">✓</span><h2>Submission requirements map</h2></div>
+    <table>
+      <thead><tr><th>Required artifact</th><th>What the brief requires</th><th>Where it is</th></tr></thead>
+      <tbody>
+        <tr><td>README and source</td><td>Version, setup, dependencies, test command, team members and contributions</td><td><span class="mono">README.md</span>, <span class="mono">app/</span>, <span class="mono">resources/</span></td></tr>
+        <tr><td>Planning and review</td><td>Test plan, risk register, numbered requirements, architecture, review findings, static analysis</td><td><span class="mono">docs/01-planning/</span></td></tr>
+        <tr><td>Test design and traceability</td><td>EP/BVA, decision table, state model, test cases, traceability matrix</td><td><span class="mono">docs/02-test-design/</span></td></tr>
+        <tr><td>Automated tests and evidence</td><td>Test source by level, logs, coverage reports, TDD history, ATDD cases, BDD scenarios</td><td><span class="mono">tests/</span>, <span class="mono">resources/js/**/__tests__</span>, <span class="mono">docs/03-evidence/</span>, <span class="mono">features/</span></td></tr>
+        <tr><td>Performance evidence</td><td>Workload script, raw measurements, chart, interpretation</td><td><span class="mono">docs/04-performance/</span></td></tr>
+        <tr><td>Defect and regression evidence</td><td>Register, reproduction, root causes, confirmation/regression</td><td><span class="mono">docs/05-defects/</span></td></tr>
+        <tr><td>CI and completion</td><td>Pipeline config and run evidence, completion report, recommendation, retrospective</td><td><span class="mono">.github/workflows/ci.yml</span>, <span class="mono">docs/06-completion/</span>, <span class="mono">docs/03-evidence/ci-runs/</span></td></tr>
+        <tr><td>Individual reflection</td><td>One page per student: contribution, challenges, lessons, links</td><td><span class="mono">docs/reflections/member1.md</span>, <span class="mono">member2.md</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Demo -->
+  <section class="block" id="demo">
+    <div class="section-head"><span class="letter">▶</span><h2>Tomorrow's demo script</h2></div>
+    <p class="what-pdf">Run these from the project root. The full PHP suite takes about 80 seconds.</p>
+    <pre><span class="c"># PHP is installed through Herd-Lite on this machine</span>
+export PATH="/Users/m/.config/herd-lite/bin:/Users/m/.local/bin:$PATH"
+
+<span class="c"># 1. Reset the data (one command, reproducible)</span>
+php artisan migrate:fresh --seed
+
+<span class="c"># 2. Functional suite: Unit + Integration + System + Acceptance</span>
+composer test:all          <span class="c"># 118 passed</span>
+
+<span class="c"># 3. Frontend suite (state model ST1-ST9 + component tests)</span>
+npx vitest run             <span class="c"># 10 passed</span>
+
+<span class="c"># 4. Static checks</span>
+npm run types              <span class="c"># tsc: no errors</span>
+npm run lint               <span class="c"># ESLint: no issues</span>
+vendor/bin/pint --test     <span class="c"># 0 changes</span>
+
+<span class="c"># 5. TDD history (three red-green-refactor cycles)</span>
+git log --oneline --reverse | tail -25
+
+<span class="c"># 6. Performance evidence</span>
+open docs/04-performance/chart.png
+open docs/04-performance/interpretation.md
+
+<span class="c"># 7. Run the app</span>
+php artisan serve
+<span class="c"># then open http://127.0.0.1:8000/timetable</span></pre>
+    <div class="grid">
+      <div class="card">
+        <h3>If asked “show a failing test”</h3>
+        <p>Open <span class="mono">docs/03-evidence/logs/tdd-red-1.txt</span>: it shows
+        <em>“Failed asserting that true is false”</em> for the same-level rule before the fix, followed by the
+        green commit.</p>
+      </div>
+      <div class="card">
+        <h3>If asked “what did you not finish?”</h3>
+        <p>Be direct: local coverage (no driver), local PHPStan report (network), Behat (network), remote CI
+        screenshots, and two open High defects (security of the mutating GET, solver performance). All are
+        recorded in the completion report.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="section-head"><span class="letter">!</span><h2>Known limitations (stated, not hidden)</h2></div>
+    <div class="grid">
+      <div class="card">
+        <h3>Evidence gaps</h3>
+        <ul>
+          <li>No local backend coverage: PHP has no Xdebug/PCOV; CI enforces ≥70%.</li>
+          <li>No local PHPStan JSON: the 32 MB download timed out repeatedly; CI runs Larastan.</li>
+          <li>BDD scenarios are documented in Gherkin and executed as Pest acceptance tests (Behat unavailable).</li>
+          <li>Remote CI green/red pages are pending capture after the push.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Product limitations</h3>
+        <ul>
+          <li>Generation is CPU-bound (~9 s) and blocks reads under load.</li>
+          <li>SQLite single-writer; higher concurrency is expected to hit locks.</li>
+          <li>Solver schedules the 17-course curated subset, not all 165 courses.</li>
+          <li><span class="mono">GET /generate-timetable</span> mutates state and is unauthenticated.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What is solid</h3>
+        <ul>
+          <li>118/118 PHP tests and 10/10 frontend tests pass.</li>
+          <li>Zero open Critical defects; three RCA-backed fixes verified by regression.</li>
+          <li>Three real TDD cycles in Git.</li>
+          <li>Nine load runs with pre-registered criteria and an honest interpretation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    CSC411 Software V&amp;V · timetable_scheduler · generated from the actual test, defect and performance evidence in this repository.
+    All numbers come from local executions on 2026-12-19/20 (commit history on <span class="mono">vv-implementation</span>).
+  </div>
+</footer>
+
+</body>
+</html>

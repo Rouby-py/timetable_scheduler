@@ -567,8 +567,10 @@
       </div>
     </div>
     <div class="callout info">
-      GitHub Actions stops at the first failing step by default, which is exactly the “stop on required-stage
-      failure” requirement. Performance tests are deliberately outside CI (the brief allows it).
+      Every diagnostic stage runs with <span class="mono">continue-on-error</span>, so a failure does not skip
+      the remaining checks; a final <strong>Stage gate</strong> fails the workflow if any stage did not succeed.
+      That keeps the required “stop on required-stage failure” behavior while giving the complete result of all
+      stages in one run. Performance tests are deliberately outside CI (the brief allows it).
     </div>
   </section>
 

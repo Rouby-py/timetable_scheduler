@@ -11,8 +11,19 @@
 5. Unit → Integration → System → Acceptance, then `npx vitest run`
 6. coverage with a `--min=70` gate
 
-GitHub Actions stops at the first failing step, which satisfies "stopping on required-stage
-failure".
+By default, GitHub Actions stops at the first failing step, which satisfies "stopping on
+required-stage failure".
+
+> **Update:** the workflow uses `continue-on-error` on each diagnostic stage (DB, static
+> analysis, the four Pest suites, Vitest, coverage) and a final **Stage gate**. A failure no
+> longer skips the remaining checks: every stage still runs, its outcome is written to
+> `stage-results.txt` and the job summary, and the gate then fails the workflow if any stage
+> did not succeed. This keeps the required "fail the pipeline" behavior while giving a complete
+> result in one run.
+>
+> To resume after a fix: run only the failing suite locally (`composer test:integration`,
+> `npx vitest run`, ...) or use GitHub's *Re-run failed jobs* / push a new commit. The full
+> command is always `composer test:all`.
 
 ## Green run (local equivalent)
 

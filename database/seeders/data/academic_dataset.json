@@ -1,0 +1,3843 @@
+{
+  "courses": [
+    {
+      "course_id": "ACM215",
+      "course_name": "Ordinary Differential Equations",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "ACM323",
+      "course_name": "Applied Numerical Methods",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "ACM422",
+      "course_name": "Operations Research",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID111",
+      "course_name": "Data Science",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID221",
+      "course_name": "Introduction to Artificial Intelligence",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID311",
+      "course_name": "Mathematics of Data Science",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID312",
+      "course_name": "Intelligent Systems",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID321",
+      "course_name": "Machine Learning",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID322",
+      "course_name": "Data Mining",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID323",
+      "course_name": "Parallel & Distributed Computing",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID324",
+      "course_name": "Image Processing",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID325",
+      "course_name": "BlockChain & Distributed Ledgers",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID326",
+      "course_name": "Data Science in Business",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID327",
+      "course_name": "Human Computer Interface",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID328",
+      "course_name": "Game Theory",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID411",
+      "course_name": "BIG Data Analytics & Visualization",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID412",
+      "course_name": "Introduction to Neural network",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID413",
+      "course_name": "Data Security",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID414",
+      "course_name": "Graduation Project (1)",
+      "credits": 2,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "AID416",
+      "course_name": "Reinforcement Learning",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID417",
+      "course_name": "Advanced Data Mining",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID421",
+      "course_name": "Computer Vision",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID422",
+      "course_name": "Natural Language Processing",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID423",
+      "course_name": "Field Training (2 Modules)",
+      "credits": 5,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "AID424",
+      "course_name": "Graduation Project (2)",
+      "credits": 4,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "AID425",
+      "course_name": "AI in Bio-Computing",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID426",
+      "course_name": "Robotics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "AID427",
+      "course_name": "New Trends in Data Science",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID428",
+      "course_name": "New Trends in AI",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "AID429",
+      "course_name": "Deep Learning",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF311",
+      "course_name": "Human Biology",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF312",
+      "course_name": "HealthCare Information Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF321",
+      "course_name": "Bioinformatics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF322",
+      "course_name": "Computational Biology",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF323",
+      "course_name": "Bio-computing",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF324",
+      "course_name": "Biochemistry",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF325",
+      "course_name": "Molecular and Cell Biology",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF326",
+      "course_name": "Genetics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF327",
+      "course_name": "Neural Networks",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF328",
+      "course_name": "Genetic Algorithms",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF329",
+      "course_name": "Biophysics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF410",
+      "course_name": "Graduation Project (1)",
+      "credits": 2,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "BIF411",
+      "course_name": "Structural Bioinformatics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF412",
+      "course_name": "Management and Design of Health Care Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF413",
+      "course_name": "Algorithms in Bioinformatics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF414",
+      "course_name": "Genomics and Proteomics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF415",
+      "course_name": "Genomic Bioinformatics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF416",
+      "course_name": "Biological Sequence Analysis",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF420",
+      "course_name": "Graduation Project (2)",
+      "credits": 4,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "BIF421",
+      "course_name": "Telemedicine",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF424",
+      "course_name": "IT Infrastructure",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF425",
+      "course_name": "New Trends in Bioinformatics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "BIF426",
+      "course_name": "Industrial/Field Training",
+      "credits": 5,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "BIO111",
+      "course_name": "Fundamentals of life Science",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CHM113",
+      "course_name": "Chemistry (1)",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CNC111",
+      "course_name": "Networks and Web Programming",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CNC222",
+      "course_name": "Introduction to Embedded Systems",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CNC223",
+      "course_name": "Computer Architecture",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "CNC311",
+      "course_name": "Computer Networks",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CNC312",
+      "course_name": "Foundations of Information Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC314",
+      "course_name": "Database Systems",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CNC320",
+      "course_name": "IS Project Management",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC321",
+      "course_name": "Cryptography and Cryptanalysis",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC322",
+      "course_name": "Enterprise Architecture",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC323",
+      "course_name": "Computer and Network Security",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC324",
+      "course_name": "IT Infrastructure",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC325",
+      "course_name": "Wireless and Mobile Networks",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC326",
+      "course_name": "System Analysis and Design",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC327",
+      "course_name": "Internet of Things",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC328",
+      "course_name": "Geographic Information Systems (GIS)",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC329",
+      "course_name": "Information Security Law Policy and Ethics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC410",
+      "course_name": "IS Strategy, Management and Acquisition",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC411",
+      "course_name": "Fundamentals of Cybersecurity",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC412",
+      "course_name": "IT Audit and Controls",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC413",
+      "course_name": "Digital Forensics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC414",
+      "course_name": "Graduation Project (1)",
+      "credits": 2,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CNC415",
+      "course_name": "Network Design and Management",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC416",
+      "course_name": "Cyber Warfare",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC417",
+      "course_name": "Forensics Management of Digital Evidence",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC418",
+      "course_name": "Software Security",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC419",
+      "course_name": "IT Security and Risk Management",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC421",
+      "course_name": "Ethical Hacking and Penetration Testing",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC422",
+      "course_name": "Cloud Computing and Virtualization",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CNC423",
+      "course_name": "Training (2 Modules)",
+      "credits": 5,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CNC424",
+      "course_name": "Graduation Project (2)",
+      "credits": 4,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CSC111",
+      "course_name": "Fundamentals of Programming",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC112",
+      "course_name": "Project Management",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC113",
+      "course_name": "Compiler Design",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC114",
+      "course_name": "Algorithms Analysis and Design",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC121",
+      "course_name": "Data Structures and Algorithms",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC122",
+      "course_name": "Advanced Programming",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC211",
+      "course_name": "Software Engineering",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC221",
+      "course_name": "Operating Systems",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "CSC314",
+      "course_name": "Software Modeling and Analysis",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC315",
+      "course_name": "Seminar and Project-Based",
+      "credits": 3,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CSC316",
+      "course_name": "Understanding Computers",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "CSC317",
+      "course_name": "Computer Graphics and Visualization",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC321",
+      "course_name": "Software Design",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC322",
+      "course_name": "Requirements Analysis and Specification",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC323",
+      "course_name": "Software Process",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC324",
+      "course_name": "Human Computer Interaction",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC410",
+      "course_name": "Software Quality",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC411",
+      "course_name": "Software Verification and Validation",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC412",
+      "course_name": "Software Security",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC413",
+      "course_name": "Graduation Project (1)",
+      "credits": 2,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CSC414",
+      "course_name": "Game Design & Development",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC415",
+      "course_name": "New Trends in Computer Science",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC417",
+      "course_name": "Software Maintenance & Evolution",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC418",
+      "course_name": "Mobile Software Engineering",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC419",
+      "course_name": "Strategy, Management and Acquisition",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC421",
+      "course_name": "New Trends in Game Design",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC422",
+      "course_name": "Fundamentals of Cloud Computing",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC423",
+      "course_name": "Field Training (2 Modules)",
+      "credits": 5,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CSC424",
+      "course_name": "Graduation Project (2)",
+      "credits": 4,
+      "course_type": "Lab"
+    },
+    {
+      "course_id": "CSC425",
+      "course_name": "Soft Computing",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC426",
+      "course_name": "Distributed Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC427",
+      "course_name": "Design Patterns",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC428",
+      "course_name": "Multimedia Communications",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSC429",
+      "course_name": "Embedded Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSE214",
+      "course_name": "Computer Organization",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "CSE312",
+      "course_name": "Discrete Mathematics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "CSE423",
+      "course_name": "Computer Graphics and Visualization",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "ECE111",
+      "course_name": "Digital Logic Design",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "ECE213",
+      "course_name": "Introduction to Electronics Engineering",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "ECE214",
+      "course_name": "Digital Signal Processing",
+      "credits": 3,
+      "course_type": "Lecture,Lab"
+    },
+    {
+      "course_id": "ECE223",
+      "course_name": "Signal and Systems",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "LRA101",
+      "course_name": "Japanese Culture",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA102",
+      "course_name": "Introduction to Philosophy",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA103",
+      "course_name": "Fine Arts Appreciation-Drawing and Paintings",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA104",
+      "course_name": "Music and Technology",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA105",
+      "course_name": "Theater and Drama",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA106",
+      "course_name": "Physical Education",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA107",
+      "course_name": "Selected topics in Japanese arts",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA108",
+      "course_name": "Art and Architecture of Ancient Egypt",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA109",
+      "course_name": "Introduction to Cultural Anthropology",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA110",
+      "course_name": "Modern Egyptian History",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA201",
+      "course_name": "Introduction to Economics and Sustainable Development",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA202",
+      "course_name": "Peace studies",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA203",
+      "course_name": "Entrepreneurship and Innovation",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA204",
+      "course_name": "Public Policy",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA205",
+      "course_name": "Egyptian Business Regulations",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA206",
+      "course_name": "Sociology of work",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA207",
+      "course_name": "African and Middle Eastern studies",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA208",
+      "course_name": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><sqlb_project><db path=\"/home/shehab/projects/timetable_scheduler/database/database.sqlite\" readonly=\"0\" foreign_keys=\"1\" case_sensitive_like=\"0\" temp_store=\"0\" wal_autocheckpoint=\"1000\" synchronous=\"2\"/><attached/><window><main_tabs open=\"structure browser pragmas query\" current=\"1\"/></window><tab_structure><column_width id=\"0\" width=\"300\"/><column_width id=\"1\" width=\"0\"/><column_width id=\"2\" width=\"100\"/><column_width id=\"3\" width=\"2221\"/><column_width id=\"4\" width=\"0\"/><expanded_item id=\"0\" parent=\"1\"/><expanded_item id=\"1\" parent=\"1\"/><expanded_item id=\"2\" parent=\"1\"/><expanded_item id=\"3\" parent=\"1\"/></tab_structure><tab_browse><table title=\"courses\" custom_title=\"0\" dock_id=\"1\" table=\"4,7:maincourses\"/><dock_state state=\"000000ff00000000fd0000000100000002000001ae000002d1fc0100000001fb000000160064006f0063006b00420072006f00770073006500310100000000000001ae0000017300ffffff000001ae0000000000000004000000040000000800000008fc00000000\"/><default_encoding codec=\"\"/><browse_table_settings><table schema=\"main\" name=\"cache\" show_row_id=\"0\" encoding=\"\" plot_x_axis=\"\" unlock_view_pk=\"_rowid_\" freeze_columns=\"0\"><sort/><column_widths><column index=\"1\" value=\"54\"/><column index=\"2\" value=\"54\"/><column index=\"3\" value=\"78\"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema=\"main\" name=\"courses\" show_row_id=\"0\" encoding=\"\" plot_x_axis=\"\" unlock_view_pk=\"_rowid_\" freeze_columns=\"0\"><sort/><column_widths><column index=\"1\" value=\"78\"/><column index=\"2\" value=\"300\"/><column index=\"3\" value=\"57\"/><column index=\"4\" value=\"226\"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema=\"main\" name=\"instructors\" show_row_id=\"0\" encoding=\"\" plot_x_axis=\"\" unlock_view_pk=\"_rowid_\" freeze_columns=\"0\"><sort/><column_widths><column index=\"1\" value=\"97\"/><column index=\"2\" value=\"179\"/><column index=\"3\" value=\"115\"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema=\"main\" name=\"rooms\" show_row_id=\"0\" encoding=\"\" plot_x_axis=\"\" unlock_view_pk=\"_rowid_\" freeze_columns=\"0\"><sort/><column_widths><column index=\"1\" value=\"93\"/><column index=\"2\" value=\"124\"/><column index=\"3\" value=\"113\"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema=\"main\" name=\"timetable\" show_row_id=\"0\" encoding=\"\" plot_x_axis=\"\" unlock_view_pk=\"_rowid_\" freeze_columns=\"0\"><sort/><column_widths><column index=\"1\" value=\"54\"/><column index=\"2\" value=\"78\"/><column index=\"3\" value=\"81\"/><column index=\"4\" value=\"75\"/><column index=\"5\" value=\"54\"/><column index=\"6\" value=\"67\"/><column index=\"7\" value=\"78\"/><column index=\"8\" value=\"99\"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name=\"SQL 1*\">UPDATE rooms\nSET room_type = REPLACE(room_type, 'FoE Drawing Lab', 'DrawingLab')</sql><current_tab id=\"0\"/></tab_sql></sqlb_project>\n",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA302",
+      "course_name": "Introduction to Life Sciences",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA303",
+      "course_name": "Introduction to Environmental Biology",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA304",
+      "course_name": "Water and Politics in Africa and Middle East",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA305",
+      "course_name": "Astronomy",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA306",
+      "course_name": "Natural Resources and Sustainability",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA401",
+      "course_name": "Japanese Language (1)",
+      "credits": 1,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA402",
+      "course_name": "Japanese Language (2)",
+      "credits": 1,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA403",
+      "course_name": "Japanese Language (3)",
+      "credits": 1,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA404",
+      "course_name": "Japanese Language (4)",
+      "credits": 1,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA405",
+      "course_name": "Key Skills Seminar (1)",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA406",
+      "course_name": "Key Skills Seminar (2)",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA407",
+      "course_name": "English Language",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA408",
+      "course_name": "Arabic Language",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA409",
+      "course_name": "Research Methods",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA410",
+      "course_name": "Fundamentals of Communication",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "LRA411",
+      "course_name": "Transformational Leadership",
+      "credits": 2,
+      "course_type": "Lecture"
+    },
+    {
+      "course_id": "MTH111",
+      "course_name": "Mathematics (1) ( Calculus + Linear Algebra)",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "MTH121",
+      "course_name": "Mathematics (2) (Calculus + Linear Algebra)",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "MTH212",
+      "course_name": "Probability and Statistics",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial"
+    },
+    {
+      "course_id": "PHY113",
+      "course_name": "Physics 1",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    },
+    {
+      "course_id": "PHY123",
+      "course_name": "Physics 2",
+      "credits": 3,
+      "course_type": "Lecture,Tutorial,Lab"
+    }
+  ],
+  "instructors": [
+    {
+      "instructor_id": "AP01",
+      "instructor_name": "Eng. Fatma Elsayed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP02",
+      "instructor_name": "Eng. Nada Essam",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP03",
+      "instructor_name": "Eng. Salma Alashry",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP04",
+      "instructor_name": "Eng. Mariam Ismael",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP05",
+      "instructor_name": "Eng. Nada Hamdy",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP06",
+      "instructor_name": "Eng. Salma Waleed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP07",
+      "instructor_name": "Eng. Menna Hamdi",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP08",
+      "instructor_name": "Eng. Omnya Ramadan",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP09",
+      "instructor_name": "Eng. Heba Abdelkader",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP10",
+      "instructor_name": "Eng. Nourhan Waleed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP11",
+      "instructor_name": "Eng. Menna Magdy",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP12",
+      "instructor_name": "Eng. Nada Ahmed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP13",
+      "instructor_name": "Eng. Laila Ibrahim",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP14",
+      "instructor_name": "Eng. Tarek Salah",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP15",
+      "instructor_name": "Eng. Rana Mohamed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP16",
+      "instructor_name": "Eng. Saeed Mostafa",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP17",
+      "instructor_name": "Eng. Maria Mounir",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP18",
+      "instructor_name": "Eng. Alaa Essam",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP19",
+      "instructor_name": "Eng. Bassant Tolba",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "AP20",
+      "instructor_name": "Eng. Menna Mahmoud",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF01",
+      "instructor_name": "Dr. Reda Elbasiony",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF02",
+      "instructor_name": "Dr. Ayman Arafa",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF03",
+      "instructor_name": "Dr. Adel Fathy",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF04",
+      "instructor_name": "Dr. Sherine Elmotasem",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF05",
+      "instructor_name": "Prof. Ahmed Allam",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF06",
+      "instructor_name": "Dr. Sameh Sherif",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF07",
+      "instructor_name": "Dr. Ahmed Arafa",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF08",
+      "instructor_name": "Dr. Ahmed Anter",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF09",
+      "instructor_name": "Prof. Mostafa Soliman",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF10",
+      "instructor_name": "Dr. Ahmed Abdel-Malk",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF11",
+      "instructor_name": "Dr. Ahmed Bayumi",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF12",
+      "instructor_name": "Dr. Hataba",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF13",
+      "instructor_name": "Dr. Reda",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF14",
+      "instructor_name": "Prof. Samir Ahmed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF15",
+      "instructor_name": "Dr. Mohamed Issa",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF16",
+      "instructor_name": "Dr. Mustafa AlSayed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF17",
+      "instructor_name": "Dr. Mohamed Akhames",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF18",
+      "instructor_name": "Prof. Marghany Hassan",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF19",
+      "instructor_name": "Dr. Nadia Fawzy",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF20",
+      "instructor_name": "Dr. Karim Hamed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF21",
+      "instructor_name": "Dr. Moustafa Mahmoud",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF22",
+      "instructor_name": "Dr. Ali Kandil",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF23",
+      "instructor_name": "Mohamad Ayad",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF24",
+      "instructor_name": "Prof. gehad G. Mohamed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF25",
+      "instructor_name": "Dr. Mostafa Mohamed",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF26",
+      "instructor_name": "Dr. Yassen",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF27",
+      "instructor_name": "Prof. Adel Al-senn",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF28",
+      "instructor_name": "Dr. Mohamed El-khateeb",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF29",
+      "instructor_name": "Prof. Said Sadik",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF30",
+      "instructor_name": "Dr. Maali Fouad",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF31",
+      "instructor_name": "Prof. Mohamed Hassan",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF32",
+      "instructor_name": "Dr. Amal Gomaa",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF33",
+      "instructor_name": "Dr. Kenji Tanaka",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF34",
+      "instructor_name": "Dr. Yumi Yamamoto",
+      "preferred_slots": null
+    },
+    {
+      "instructor_id": "PROF35",
+      "instructor_name": "Dr. Haruto Ito",
+      "preferred_slots": null
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": "B07.F1.01",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.02",
+      "room_type": "Classroom",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B07.F1.04",
+      "room_type": "ComputerLab",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.20",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.21",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.22",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.23",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.F1.24",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B07.G.01",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B07.G.12",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B07.Theater",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B08.F1.06",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B08.F1.07",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B08.F1.10",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B08.F1.11",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B08.F1.25",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B08.G.41",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B08.Theater",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B09.F1.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B09.F1.05",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B09.F1.09",
+      "room_type": "Classroom",
+      "room_capacity": 15
+    },
+    {
+      "room_id": "B09.F1.12",
+      "room_type": "Classroom",
+      "room_capacity": 15
+    },
+    {
+      "room_id": "B09.F1.13",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B09.F1.14",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B09.F1.22",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B09.G.35",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B09.Theater",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B10.F1.06",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.F1.07",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.F1.08",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.F1.10",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.F1.11",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.F1.18",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B10.Theater",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B17.F1.03",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B17.F1.08",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.F1.09",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.F1.13",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.F1.14",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.F1.15",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B17.F1.16",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B17.F1.17",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.F1.18",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.01",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B17.G.02",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.07",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.08",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.09",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B17.G.12",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.16",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B17.G.17",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B17.G.19",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.20",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.21",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B17.G.22",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B18.F1-21",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B18.F1.01",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.F1.02",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.F1.05",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.F1.08",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.F1.10",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.F1.12",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.F1.13",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.F1.14",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.F1.19",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.F1.20",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.01",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B18.G.02",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.03",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.05",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B18.G.07",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.08",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B18.G.09",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.G.11",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.12",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.13",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.G.14",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B18.G.16",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.17",
+      "room_type": "ComputerLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B18.G.18",
+      "room_type": "ComputerLab",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B18.G.19",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.20",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B18.G.21",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B25.F1-19",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B25.F1.10",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.F1.11",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.F1.13",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.F1.14",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.F1.18",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.G-21",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B25.G.02",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.G.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.G.05",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.G.13",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B25.G.15",
+      "room_type": "BiologyLab",
+      "room_capacity": null
+    },
+    {
+      "room_id": "B25.G.16",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B25.G.17",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.F1.01",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.F1.02",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.F1.03",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.F1.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.F1.08",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.F1.10",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.F1.12",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.F1.13",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.F1.16",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.F1.19",
+      "room_type": "DrawingStudio",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G-22",
+      "room_type": "Theater",
+      "room_capacity": 100
+    },
+    {
+      "room_id": "B26.G.01",
+      "room_type": "DrawingStudio",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B26.G.02",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B26.G.03",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.04",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.06",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.07",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.08",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "B26.G.10",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.11",
+      "room_type": "DrawingStudio",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B26.G.12",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.13",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.14",
+      "room_type": "Classroom",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B26.G.18",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.19",
+      "room_type": "DrawingStudio",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "B26.G.20",
+      "room_type": "Classroom",
+      "room_capacity": 25
+    },
+    {
+      "room_id": "B26.G.21",
+      "room_type": "Classroom",
+      "room_capacity": 75
+    },
+    {
+      "room_id": "BlueHall",
+      "room_type": "Hall",
+      "room_capacity": 150
+    },
+    {
+      "room_id": "GreenHall",
+      "room_type": "Hall",
+      "room_capacity": 150
+    },
+    {
+      "room_id": "RedHall",
+      "room_type": "Hall",
+      "room_capacity": 150
+    },
+    {
+      "room_id": "YellowHall",
+      "room_type": "Hall",
+      "room_capacity": 150
+    },
+    {
+      "room_id": "coe.F1.12",
+      "room_type": "DrawingLab",
+      "room_capacity": 50
+    },
+    {
+      "room_id": "coe.F1.14",
+      "room_type": "PhysicsLab",
+      "room_capacity": null
+    }
+  ],
+  "qualified_courses": [
+    {
+      "instructor_id": "PROF01",
+      "course_id": "CSC111"
+    },
+    {
+      "instructor_id": "PROF02",
+      "course_id": "MTH111"
+    },
+    {
+      "instructor_id": "PROF02",
+      "course_id": "ACM215"
+    },
+    {
+      "instructor_id": "PROF02",
+      "course_id": "MTH121"
+    },
+    {
+      "instructor_id": "PROF02",
+      "course_id": "CNC320"
+    },
+    {
+      "instructor_id": "PROF02",
+      "course_id": "CSC321"
+    },
+    {
+      "instructor_id": "PROF03",
+      "course_id": "PHY113"
+    },
+    {
+      "instructor_id": "PROF03",
+      "course_id": "PHY123"
+    },
+    {
+      "instructor_id": "PROF04",
+      "course_id": "LRA101"
+    },
+    {
+      "instructor_id": "PROF05",
+      "course_id": "ECE111"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "ECE111"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "BIF411"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "BIF412"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "BIF312"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "BIF322"
+    },
+    {
+      "instructor_id": "PROF06",
+      "course_id": "BIF421"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "CSC211"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "AID413"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "AID427"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "CNC411"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "CSC221"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "CNC320"
+    },
+    {
+      "instructor_id": "PROF07",
+      "course_id": "CNC321"
+    },
+    {
+      "instructor_id": "PROF08",
+      "course_id": "AID311"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CSE214"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CSC315"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CNC222"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CNC223"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CSC429"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CSC113"
+    },
+    {
+      "instructor_id": "PROF10",
+      "course_id": "CNC325"
+    },
+    {
+      "instructor_id": "PROF10",
+      "course_id": "ECE214"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "AID428"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "AID312"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "CSC415"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "BIF327"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "AID412"
+    },
+    {
+      "instructor_id": "PROF11",
+      "course_id": "AID422"
+    },
+    {
+      "instructor_id": "PROF12",
+      "course_id": "CNC418"
+    },
+    {
+      "instructor_id": "PROF12",
+      "course_id": "CNC419"
+    },
+    {
+      "instructor_id": "PROF12",
+      "course_id": "CSC317"
+    },
+    {
+      "instructor_id": "PROF12",
+      "course_id": "CSE423"
+    },
+    {
+      "instructor_id": "PROF13",
+      "course_id": "CNC312"
+    },
+    {
+      "instructor_id": "PROF13",
+      "course_id": "AID426"
+    },
+    {
+      "instructor_id": "PROF13",
+      "course_id": "CSC317"
+    },
+    {
+      "instructor_id": "PROF13",
+      "course_id": "CSC422"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "CNC413"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "CNC311"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "CNC323"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "CNC324"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "CNC327"
+    },
+    {
+      "instructor_id": "PROF14",
+      "course_id": "AID413"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "BIF425"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "AID417"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "CNC314"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "CSC122"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "BIF321"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "BIF323"
+    },
+    {
+      "instructor_id": "PROF15",
+      "course_id": "BIF328"
+    },
+    {
+      "instructor_id": "PROF16",
+      "course_id": "CSC426"
+    },
+    {
+      "instructor_id": "PROF16",
+      "course_id": "CSC412"
+    },
+    {
+      "instructor_id": "PROF16",
+      "course_id": "CNC415"
+    },
+    {
+      "instructor_id": "PROF16",
+      "course_id": "CSC314"
+    },
+    {
+      "instructor_id": "PROF16",
+      "course_id": "CSC414"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CSC410"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CSC411"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CNC324"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "BIF424"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "AID323"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CSC324"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "AID421"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CSC425"
+    },
+    {
+      "instructor_id": "PROF17",
+      "course_id": "CSC427"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "BIF413"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "AID321"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "AID411"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "CSC114"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "CSC322"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "CSE312"
+    },
+    {
+      "instructor_id": "PROF18",
+      "course_id": "AID111"
+    },
+    {
+      "instructor_id": "PROF19",
+      "course_id": "CSC221"
+    },
+    {
+      "instructor_id": "PROF19",
+      "course_id": "AID322"
+    },
+    {
+      "instructor_id": "PROF19",
+      "course_id": "CNC111"
+    },
+    {
+      "instructor_id": "PROF20",
+      "course_id": "MTH212"
+    },
+    {
+      "instructor_id": "PROF20",
+      "course_id": "CSC112"
+    },
+    {
+      "instructor_id": "PROF20",
+      "course_id": "ECE213"
+    },
+    {
+      "instructor_id": "PROF21",
+      "course_id": "CSC121"
+    },
+    {
+      "instructor_id": "PROF21",
+      "course_id": "CSC323"
+    },
+    {
+      "instructor_id": "PROF21",
+      "course_id": "CNC422"
+    },
+    {
+      "instructor_id": "PROF22",
+      "course_id": "MTH121"
+    },
+    {
+      "instructor_id": "PROF22",
+      "course_id": "ACM323"
+    },
+    {
+      "instructor_id": "PROF23",
+      "course_id": "CHM113"
+    },
+    {
+      "instructor_id": "PROF24",
+      "course_id": "CHM113"
+    },
+    {
+      "instructor_id": "PROF25",
+      "course_id": "AID322"
+    },
+    {
+      "instructor_id": "PROF25",
+      "course_id": "AID325"
+    },
+    {
+      "instructor_id": "PROF26",
+      "course_id": "AID324"
+    },
+    {
+      "instructor_id": "PROF26",
+      "course_id": "CNC421"
+    },
+    {
+      "instructor_id": "PROF27",
+      "course_id": "LRA201"
+    },
+    {
+      "instructor_id": "PROF27",
+      "course_id": "LRA104"
+    },
+    {
+      "instructor_id": "PROF28",
+      "course_id": "LRA203"
+    },
+    {
+      "instructor_id": "PROF28",
+      "course_id": "LRA105"
+    },
+    {
+      "instructor_id": "PROF29",
+      "course_id": "LRA206"
+    },
+    {
+      "instructor_id": "PROF29",
+      "course_id": "LRA306"
+    },
+    {
+      "instructor_id": "PROF30",
+      "course_id": "LRA405"
+    },
+    {
+      "instructor_id": "PROF31",
+      "course_id": "LRA409"
+    },
+    {
+      "instructor_id": "PROF31",
+      "course_id": "LRA208"
+    },
+    {
+      "instructor_id": "PROF32",
+      "course_id": "LRA410"
+    },
+    {
+      "instructor_id": "PROF32",
+      "course_id": "LRA103"
+    },
+    {
+      "instructor_id": "PROF33",
+      "course_id": "LRA401"
+    },
+    {
+      "instructor_id": "PROF33",
+      "course_id": "LRA402"
+    },
+    {
+      "instructor_id": "PROF33",
+      "course_id": "LRA403"
+    },
+    {
+      "instructor_id": "PROF34",
+      "course_id": "LRA401"
+    },
+    {
+      "instructor_id": "PROF34",
+      "course_id": "LRA402"
+    },
+    {
+      "instructor_id": "PROF34",
+      "course_id": "LRA404"
+    },
+    {
+      "instructor_id": "PROF35",
+      "course_id": "LRA401"
+    },
+    {
+      "instructor_id": "PROF35",
+      "course_id": "LRA403"
+    },
+    {
+      "instructor_id": "PROF35",
+      "course_id": "LRA404"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "AID417"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "CNC311"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "CSC122"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "BIF328"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "CNC321"
+    },
+    {
+      "instructor_id": "AP01",
+      "course_id": "CNC422"
+    },
+    {
+      "instructor_id": "AP02",
+      "course_id": "AID411"
+    },
+    {
+      "instructor_id": "AP02",
+      "course_id": "BIF425"
+    },
+    {
+      "instructor_id": "AP02",
+      "course_id": "CSC121"
+    },
+    {
+      "instructor_id": "AP02",
+      "course_id": "CSC122"
+    },
+    {
+      "instructor_id": "AP02",
+      "course_id": "AID325"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "AID321"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "CNC314"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "CSC114"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "CSC122"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "AID322"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "CSC321"
+    },
+    {
+      "instructor_id": "AP03",
+      "course_id": "CSC322"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "CSC111"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "CNC411"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "CSC121"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "CSC221"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "BIF321"
+    },
+    {
+      "instructor_id": "AP04",
+      "course_id": "BIF322"
+    },
+    {
+      "instructor_id": "AP05",
+      "course_id": "CSC111"
+    },
+    {
+      "instructor_id": "AP05",
+      "course_id": "CNC311"
+    },
+    {
+      "instructor_id": "AP05",
+      "course_id": "CSE312"
+    },
+    {
+      "instructor_id": "AP05",
+      "course_id": "BIF421"
+    },
+    {
+      "instructor_id": "AP05",
+      "course_id": "CNC422"
+    },
+    {
+      "instructor_id": "AP06",
+      "course_id": "AID312"
+    },
+    {
+      "instructor_id": "AP06",
+      "course_id": "AID311"
+    },
+    {
+      "instructor_id": "AP06",
+      "course_id": "CSC323"
+    },
+    {
+      "instructor_id": "AP06",
+      "course_id": "CNC421"
+    },
+    {
+      "instructor_id": "AP06",
+      "course_id": "CSC317"
+    },
+    {
+      "instructor_id": "AP07",
+      "course_id": "CNC312"
+    },
+    {
+      "instructor_id": "AP07",
+      "course_id": "CNC111"
+    },
+    {
+      "instructor_id": "AP07",
+      "course_id": "CSC122"
+    },
+    {
+      "instructor_id": "AP07",
+      "course_id": "CSC324"
+    },
+    {
+      "instructor_id": "AP07",
+      "course_id": "AID426"
+    },
+    {
+      "instructor_id": "AP08",
+      "course_id": "CSE214"
+    },
+    {
+      "instructor_id": "AP08",
+      "course_id": "CSC315"
+    },
+    {
+      "instructor_id": "AP08",
+      "course_id": "CNC222"
+    },
+    {
+      "instructor_id": "AP09",
+      "course_id": "CSE214"
+    },
+    {
+      "instructor_id": "AP09",
+      "course_id": "BIF327"
+    },
+    {
+      "instructor_id": "AP09",
+      "course_id": "AID412"
+    },
+    {
+      "instructor_id": "AP09",
+      "course_id": "AID422"
+    },
+    {
+      "instructor_id": "AP10",
+      "course_id": "AID312"
+    },
+    {
+      "instructor_id": "AP10",
+      "course_id": "CNC314"
+    },
+    {
+      "instructor_id": "AP10",
+      "course_id": "CSC121"
+    },
+    {
+      "instructor_id": "AP10",
+      "course_id": "CNC324"
+    },
+    {
+      "instructor_id": "AP10",
+      "course_id": "CNC421"
+    },
+    {
+      "instructor_id": "AP11",
+      "course_id": "CSC211"
+    },
+    {
+      "instructor_id": "AP11",
+      "course_id": "CSC317"
+    },
+    {
+      "instructor_id": "AP11",
+      "course_id": "AID323"
+    },
+    {
+      "instructor_id": "AP11",
+      "course_id": "CSE312"
+    },
+    {
+      "instructor_id": "AP11",
+      "course_id": "CSC422"
+    },
+    {
+      "instructor_id": "AP12",
+      "course_id": "CSC211"
+    },
+    {
+      "instructor_id": "AP12",
+      "course_id": "CSC317"
+    },
+    {
+      "instructor_id": "AP12",
+      "course_id": "AID325"
+    },
+    {
+      "instructor_id": "AP12",
+      "course_id": "CSC422"
+    },
+    {
+      "instructor_id": "AP13",
+      "course_id": "CSC121"
+    },
+    {
+      "instructor_id": "AP13",
+      "course_id": "PHY113"
+    },
+    {
+      "instructor_id": "AP13",
+      "course_id": "ECE111"
+    },
+    {
+      "instructor_id": "AP14",
+      "course_id": "CSE214"
+    },
+    {
+      "instructor_id": "AP14",
+      "course_id": "AID311"
+    },
+    {
+      "instructor_id": "AP14",
+      "course_id": "CNC314"
+    },
+    {
+      "instructor_id": "AP15",
+      "course_id": "CNC223"
+    },
+    {
+      "instructor_id": "AP15",
+      "course_id": "AID324"
+    },
+    {
+      "instructor_id": "AP16",
+      "course_id": "CSC221"
+    },
+    {
+      "instructor_id": "AP16",
+      "course_id": "CNC320"
+    },
+    {
+      "instructor_id": "AP16",
+      "course_id": "AID421"
+    },
+    {
+      "instructor_id": "AP16",
+      "course_id": "CSC427"
+    },
+    {
+      "instructor_id": "AP17",
+      "course_id": "CSC221"
+    },
+    {
+      "instructor_id": "AP17",
+      "course_id": "CNC323"
+    },
+    {
+      "instructor_id": "AP17",
+      "course_id": "CSC425"
+    },
+    {
+      "instructor_id": "AP18",
+      "course_id": "BIF323"
+    },
+    {
+      "instructor_id": "AP18",
+      "course_id": "AID421"
+    },
+    {
+      "instructor_id": "AP19",
+      "course_id": "CNC325"
+    },
+    {
+      "instructor_id": "AP20",
+      "course_id": "CNC327"
+    },
+    {
+      "instructor_id": "AP20",
+      "course_id": "AID422"
+    }
+  ],
+  "orphaned_qualified_courses_removed": [
+    {
+      "instructor_id": "PROF08",
+      "course_id": "SPS315"
+    },
+    {
+      "instructor_id": "PROF09",
+      "course_id": "CSC115"
+    },
+    {
+      "instructor_id": "PROF10",
+      "course_id": "ECE324"
+    },
+    {
+      "instructor_id": "AP08",
+      "course_id": "CSC115"
+    }
+  ],
+  "timetable_placeholders": [
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": null,
+      "day": "Sunday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "1",
+      "day": "Sunday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "2",
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "3",
+      "day": "Sunday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "4",
+      "day": "Sunday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "5",
+      "day": "Monday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "6",
+      "day": "Monday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "7",
+      "day": "Monday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "8",
+      "day": "Monday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "9",
+      "day": "Tuesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "10",
+      "day": "Tuesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "11",
+      "day": "Tuesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "12",
+      "day": "Tuesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "13",
+      "day": "Wednesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "14",
+      "day": "Wednesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "15",
+      "day": "Wednesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "16",
+      "day": "Wednesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "17",
+      "day": "Thursday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "18",
+      "day": "Thursday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "19",
+      "day": "Thursday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "20",
+      "day": "Thursday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "1",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "21",
+      "day": "Sunday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "22",
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "23",
+      "day": "Sunday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "24",
+      "day": "Sunday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "25",
+      "day": "Monday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "26",
+      "day": "Monday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "27",
+      "day": "Monday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "28",
+      "day": "Monday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "29",
+      "day": "Tuesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "30",
+      "day": "Tuesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "31",
+      "day": "Tuesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "32",
+      "day": "Tuesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "33",
+      "day": "Wednesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "34",
+      "day": "Wednesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "35",
+      "day": "Wednesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "36",
+      "day": "Wednesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "37",
+      "day": "Thursday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "38",
+      "day": "Thursday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "39",
+      "day": "Thursday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "40",
+      "day": "Thursday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "2",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "41",
+      "day": "Sunday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "42",
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "43",
+      "day": "Sunday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "44",
+      "day": "Sunday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "45",
+      "day": "Monday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "46",
+      "day": "Monday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "47",
+      "day": "Monday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "48",
+      "day": "Monday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "49",
+      "day": "Tuesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "50",
+      "day": "Tuesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "51",
+      "day": "Tuesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "52",
+      "day": "Tuesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "53",
+      "day": "Wednesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "54",
+      "day": "Wednesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "55",
+      "day": "Wednesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "56",
+      "day": "Wednesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "57",
+      "day": "Thursday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "58",
+      "day": "Thursday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "59",
+      "day": "Thursday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "60",
+      "day": "Thursday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "3",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "61",
+      "day": "Sunday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "62",
+      "day": "Sunday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "63",
+      "day": "Sunday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "64",
+      "day": "Sunday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "65",
+      "day": "Monday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "66",
+      "day": "Monday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "67",
+      "day": "Monday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "68",
+      "day": "Monday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "69",
+      "day": "Tuesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "70",
+      "day": "Tuesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "71",
+      "day": "Tuesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "72",
+      "day": "Tuesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "73",
+      "day": "Wednesday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "74",
+      "day": "Wednesday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "75",
+      "day": "Wednesday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "76",
+      "day": "Wednesday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "77",
+      "day": "Thursday",
+      "start_time": "9:00",
+      "end_time": "10:30",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "78",
+      "day": "Thursday",
+      "start_time": "10:45",
+      "end_time": "12:15",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "79",
+      "day": "Thursday",
+      "start_time": "12:30",
+      "end_time": "14:00",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    },
+    {
+      "id": "80",
+      "day": "Thursday",
+      "start_time": "14:15",
+      "end_time": "15:45",
+      "level": "4",
+      "room_id": null,
+      "course_id": null,
+      "instructor_id": null
+    }
+  ]
+}

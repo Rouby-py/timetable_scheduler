@@ -1,0 +1,39 @@
+
+   FAIL  Tests\Unit\ConstraintCheckerTest
+  ✓ it applies the base decision table with dataset "R1 different slots always accepted"
+  ✓ it applies the base decision table with dataset "R2 same slot, distinct rooms and instructors"
+  ✓ it applies the base decision table with dataset "R3 same slot, same instructor, distinct rooms"
+  ✓ it applies the base decision table with dataset "R4 same slot, same room, distinct instructors"
+  ✓ it applies the base decision table with dataset "R5 same slot, same room, same instructor"
+  ✓ it applies the base decision table with dataset "R6 same slot, both instructors null, distinct rooms"
+  ✓ it applies the base decision table with dataset "R7 same slot, one instructor null, distinct rooms"
+  ✓ it is symmetric for every decision-table rule with dataset "accept"
+  ✓ it is symmetric for every decision-table rule with dataset "instructor conflict"
+  ✓ it is symmetric for every decision-table rule with dataset "room conflict"
+  ✓ it checks a candidate against every value already assigned
+  ⨯ it rejects two sessions of the same level in the same slot
+  ✓ it accepts sessions of different levels in the same slot
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "both unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "first unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "second unknown"
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Unit\ConstraintCheckerTest > it rejects two sessions of the…   
+  Failed asserting that true is false.
+
+  at tests/Unit/ConstraintCheckerTest.php:72
+     68▕ it('rejects two sessions of the same level in the same slot', function () {
+     69▕     $first = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R1', 'instructor_id' => 'PROF1', 'level' => 1];
+     70▕     $second = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R2', 'instructor_id' => 'PROF2', 'level' => 1];
+     71▕ 
+  ➜  72▕     expect((new ConstraintChecker)->isConsistentPair($first, $second))->toBeFalse();
+     73▕ });
+     74▕ 
+     75▕ it('accepts sessions of different levels in the same slot', function () {
+     76▕     $first = ['slot' => 'Sunday-09:00-10:30', 'room_id' => 'R1', 'instructor_id' => 'PROF1', 'level' => 1];
+
+  1   tests/Unit/ConstraintCheckerTest.php:72
+
+
+  Tests:    1 failed, 15 passed (21 assertions)
+  Duration: 0.06s
+

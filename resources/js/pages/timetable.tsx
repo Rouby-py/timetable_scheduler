@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Head } from '@inertiajs/react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -10,7 +10,7 @@ import WaitingPage from '@/components/waiting-page';
 import { formatDistanceToNow } from 'date-fns';
 
 const daysOfWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'];
-const timeSlots = ['09:00-10:30', '10:45-12:15', '12:30-14:00', '14:15-15:45', '16:00-17:30'];
+const timeSlots = ['09:00-10:30', '10:45-12:15', '12:30-14:00', '14:15-15:45'];
 
 const Timetable = () => {
   const [showWaitingPage, setShowWaitingPage] = useState(false);
@@ -23,26 +23,6 @@ const Timetable = () => {
     fetchTimetable,
     generateTimetable
   } = useTimetable();
-
--  // Function to get color based on course ID (for visual distinction)
--  const getCourseColor = (courseId: string) => {
--    const colors = [
--      'bg-blue-100 border-blue-300 text-blue-800',
--      'bg-green-100 border-green-300 text-green-800',
--      'bg-purple-100 border-purple-300 text-purple-800',
--      'bg-yellow-100 border-yellow-300 text-yellow-800',
--      'bg-pink-100 border-pink-300 text-pink-800',
--      'bg-indigo-100 border-indigo-300 text-indigo-800',
--      'bg-red-100 border-red-300 text-red-800',
--      'bg-orange-100 border-orange-300 text-orange-800',
--      'bg-teal-100 border-teal-300 text-teal-800',
--      'bg-cyan-100 border-cyan-300 text-cyan-800',
--    ];
--
--    // Simple hash function to assign consistent colors
--    const hash = courseId.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
--    return colors[hash % colors.length];
--  };
 
   // Function to handle compute button click
   const handleCompute = () => {
@@ -67,8 +47,7 @@ const Timetable = () => {
     const courses = [];
     for (const [courseId, types] of Object.entries(timetableData.data)) {
       for (const [type, details] of Object.entries(types)) {
-        const [slotDay, slotTime] = details.slot.split('-');
-        if (slotDay === day && slotTime === timeSlot.split('-')[0]) {
+        if (details.slot === `${day}-${timeSlot}`) {
           courses.push({
             courseId,
             type,
@@ -153,11 +132,11 @@ const Timetable = () => {
                         </div>
                         <div className="bg-purple-50 p-3 rounded-lg border border-purple-100">
                           <p className="text-sm text-purple-600 font-medium">Backtracks</p>
-                          <p className="text-lg font-semibold text-purple-800">{timetableData.statistics.backtracks}</p>
+                          <p className="text-lg font-semibold text-purple-800">{timetableData.statistics?.backtracks ?? 0}</p>
                         </div>
                         <div className="bg-yellow-50 p-3 rounded-lg border border-yellow-100">
                           <p className="text-sm text-yellow-600 font-medium">Consistency Checks</p>
-                          <p className="text-lg font-semibold text-yellow-800">{timetableData.statistics.consistency_checks}</p>
+                          <p className="text-lg font-semibold text-yellow-800">{timetableData.statistics?.consistency_checks ?? 0}</p>
                         </div>
                       </div>
                     </Card>
@@ -185,7 +164,7 @@ const Timetable = () => {
                     </Card>
                   </div>
 
-                  <div className="overflow-x-auto rounded-lg shdow-md">
+                  <div className="overflow-x-auto rounded-lg shadow-md">
                     <table className="min-w-full bg-white border border-gray-200 rounded-lg">
                       <thead>
                         <tr>

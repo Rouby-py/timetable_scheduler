@@ -1,0 +1,170 @@
+
+   PASS  Tests\Unit\ConstraintCheckerTest
+  ✓ it applies the base decision table with dataset "R1 different slots… 0.01s  
+  ✓ it applies the base decision table with dataset "R2 same slot, distinct rooms and instructors"
+  ✓ it applies the base decision table with dataset "R3 same slot, same instructor, distinct rooms"
+  ✓ it applies the base decision table with dataset "R4 same slot, same room, distinct instructors"
+  ✓ it applies the base decision table with dataset "R5 same slot, same room, same instructor"
+  ✓ it applies the base decision table with dataset "R6 same slot, both instructors null, distinct rooms"
+  ✓ it applies the base decision table with dataset "R7 same slot, one instructor null, distinct rooms"
+  ✓ it is symmetric for every decision-table rule with dataset "accept"
+  ✓ it is symmetric for every decision-table rule with dataset "instructor conflict"
+  ✓ it is symmetric for every decision-table rule with dataset "room conflict"
+  ✓ it checks a candidate against every value already assigned
+  ✓ it rejects two sessions of the same level in the same slot
+  ✓ it accepts sessions of different levels in the same slot
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "both unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "first unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "second unknown"
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                    0.01s  
+
+   PASS  Tests\Unit\RoomFilterTest
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 24 (below boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 25 (boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 26 (above boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap null (special partition)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 0 (invalid partition)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap -1 (invalid partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 1 (minimum valid)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 24 (below boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 25 (boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 26 (above boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap null (special partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 0 (invalid partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap -1 (invalid partition)"
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Classroom')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('ComputerLab')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('PhysicsLab')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Hall')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Theater')
+  ✓ it matches Lab rooms by room_type substring with dataset "computer lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "physics lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "biology lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "drawing lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "plain classroom"
+  ✓ it matches Lab rooms by room_type substring with dataset "theater"
+  ✓ it selects the instructor id prefix per session type with dataset "lecture"
+  ✓ it selects the instructor id prefix per session type with dataset "tutorial"
+  ✓ it selects the instructor id prefix per session type with dataset "lab"
+  ✓ it documented legacy behavior: unknown session type follows the Lab branch
+
+   PASS  Tests\Unit\TimetableSolverTest
+  ✓ it finds a conflict-free assignment for a small instance             0.01s  
+  ✓ it returns null when the instance is unsatisfiable
+  ✓ it MRV selects the variable with the smallest remaining domain
+  ✓ it LCV tries the least constraining value first
+  ✓ it forward checking prunes conflicting values and restore puts them back
+
+   PASS  Tests\Integration\AcademicDatasetIntegrityTest
+  ✓ it seeds a dataset with no orphaned qualified_courses rows           0.20s  
+  ✓ it seeds timetable rows whose course and room references exist       0.01s  
+  ✓ it loads the full academic dataset                                   0.01s  
+
+   PASS  Tests\Integration\DomainBuilderTest
+  ✓ it builds type-specific domains from rooms and qualified instructor… 0.02s  
+  ✓ it falls back to a null instructor when no qualified instructor mat… 0.01s  
+  ✓ it produces an empty domain when no room matches the session type    0.01s  
+  ✓ it creates one variable per comma-separated session type             0.01s  
+  ✓ it attaches the course level to every domain value                   0.01s  
+
+   PASS  Tests\Integration\ModelRelationshipsTest
+  ✓ it exposes belongsTo relations from a timetable row                  0.01s  
+  ✓ it exposes hasMany timetable relations from the academic models      0.01s  
+
+   PASS  Tests\Integration\TimetablePersisterTest
+  ✓ it replaces scheduled rows and stores level and session type         0.01s  
+  ✓ it keeps placeholder rows whose course_id is null                    0.01s  
+  ✓ it rolls back the whole write when an insert fails                   0.01s  
+
+   PASS  Tests\Feature\Auth\AuthenticationTest
+  ✓ login screen can be rendered                                         0.02s  
+  ✓ users can authenticate using the login screen                        0.02s  
+  ✓ users with two factor enabled are redirected to two factor challeng… 0.01s  
+  ✓ users can not authenticate with invalid password                     0.01s  
+  ✓ users can logout                                                     0.01s  
+  ✓ users are rate limited                                               0.01s  
+
+   PASS  Tests\Feature\Auth\EmailVerificationTest
+  ✓ email verification screen can be rendered                            0.01s  
+  ✓ email can be verified                                                0.01s  
+  ✓ email is not verified with invalid hash                              0.01s  
+  ✓ email is not verified with invalid user id                           0.01s  
+  ✓ verified user is redirected to dashboard from verification prompt    0.01s  
+  ✓ already verified user visiting verification link is redirected with… 0.01s  
+
+   PASS  Tests\Feature\Auth\PasswordConfirmationTest
+  ✓ confirm password screen can be rendered                              0.01s  
+  ✓ password confirmation requires authentication                        0.01s  
+
+   PASS  Tests\Feature\Auth\PasswordResetTest
+  ✓ reset password link screen can be rendered                           0.01s  
+  ✓ reset password link can be requested                                 0.22s  
+  ✓ reset password screen can be rendered                                0.23s  
+  ✓ password can be reset with valid token                               0.24s  
+  ✓ password cannot be reset with invalid token                          0.22s  
+
+   PASS  Tests\Feature\Auth\RegistrationTest
+  ✓ registration screen can be rendered                                  0.02s  
+  ✓ new users can register                                               0.01s  
+
+   PASS  Tests\Feature\Auth\TwoFactorChallengeTest
+  ✓ two factor challenge redirects to login when not authenticated       0.01s  
+  ✓ two factor challenge can be rendered                                 0.01s  
+
+   PASS  Tests\Feature\Auth\VerificationNotificationTest
+  ✓ sends verification notification                                      0.01s  
+  ✓ does not send verification notification if email is verified         0.01s  
+
+   PASS  Tests\Feature\DashboardTest
+  ✓ guests are redirected to the login page                              0.01s  
+  ✓ authenticated users can visit the dashboard                          0.02s  
+
+   PASS  Tests\Feature\DebugRouteTest
+  ✓ it does not expose the debug /test endpoint in the testing environm… 0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ it returns a successful response                                     0.01s  
+
+   PASS  Tests\Feature\Settings\PasswordUpdateTest
+  ✓ password update page is displayed                                    0.01s  
+  ✓ password can be updated                                              0.02s  
+  ✓ correct password must be provided to update password                 0.01s  
+
+   PASS  Tests\Feature\Settings\ProfileUpdateTest
+  ✓ profile page is displayed                                            0.01s  
+  ✓ profile information can be updated                                   0.01s  
+  ✓ email verification status is unchanged when the email address is un… 0.01s  
+  ✓ user can delete their account                                        0.01s  
+  ✓ correct password must be provided to delete account                  0.01s  
+
+   PASS  Tests\Feature\Settings\TwoFactorAuthenticationTest
+  ✓ two factor settings page can be rendered                             0.01s  
+  ✓ two factor settings page requires password confirmation when enable… 0.01s  
+  ✓ two factor settings page does not requires password confirmation wh… 0.01s  
+  ✓ two factor settings page returns forbidden response when two factor… 0.01s  
+
+   PASS  Tests\Feature\TimetableApiTest
+  ✓ it generates and persists a conflict-free timetable                 10.50s  
+  ✓ it is idempotent: regenerating replaces the previous schedule       21.02s  
+  ✓ it returns the persisted timetable from getAssignment               11.17s  
+  ✓ it filters getAssignment by level                                   10.37s  
+  ✓ it rejects out-of-range and non-integer level filters with ('0')     0.01s  
+  ✓ it rejects out-of-range and non-integer level filters with ('5')     0.01s  
+  ✓ it rejects out-of-range and non-integer level filters with ('abc')   0.01s  
+  ✓ it rejects out-of-range and non-integer level filters with ('-1')    0.01s  
+  ✓ it rejects out-of-range and non-integer level filters with ('1.5')   0.01s  
+  ✓ it returns an empty successful payload when nothing is saved         0.01s  
+
+   PASS  Tests\Feature\TimetableCharacterizationTest
+  ✓ it characterizes GET /generate-timetable response shape before ref… 10.90s  
+
+   PASS  Tests\Acceptance\LevelClashAcceptanceTest
+  ✓ it AT-01: no two sessions of the same level share a time slot       11.13s  
+  ✓ it AT-02: returns success false with a clear message when no soluti… 0.02s  
+  ✓ it AT-03: sessions of different levels may share a slot              0.01s  
+
+  Tests:    118 passed (482 assertions)
+  Duration: 77.00s
+

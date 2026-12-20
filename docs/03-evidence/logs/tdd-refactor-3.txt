@@ -1,0 +1,9 @@
+
+   PASS  Tests\Integration\TimetablePersisterTest
+  ✓ it replaces scheduled rows and stores level and session type         0.14s  
+  ✓ it keeps placeholder rows whose course_id is null                    0.01s  
+  ✓ it rolls back the whole write when an insert fails                   0.01s  
+
+  Tests:    3 passed (9 assertions)
+  Duration: 0.20s
+

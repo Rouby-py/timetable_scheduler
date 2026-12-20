@@ -1,0 +1,9 @@
+
+   PASS  Tests\Acceptance\LevelClashAcceptanceTest
+  ✓ it AT-01: no two sessions of the same level share a time slot       10.26s  
+  ✓ it AT-02: returns success false with a clear message when no soluti… 0.02s  
+  ✓ it AT-03: sessions of different levels may share a slot              0.01s  
+
+  Tests:    3 passed (7 assertions)
+  Duration: 10.32s
+

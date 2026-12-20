@@ -1,0 +1,123 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_sqlite, sqlite3
+          coverage: xdebug
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      # --- Prerequisites: if these fail, there is nothing to test. ---
+      - name: Install dependencies
+        run: |
+          composer install --no-interaction --prefer-dist
+          npm ci
+          cp .env.example .env
+          php artisan key:generate
+
+      - name: Build frontend
+        run: npm run build
+
+      # --- Diagnostic stages: they always run, even after a failure. ---
+      - name: Prepare DB
+        id: db
+        continue-on-error: true
+        run: |
+          touch database/database.sqlite
+          php artisan migrate:fresh --seed --force
+
+      - name: Static analysis (PHP)
+        id: static_php
+        continue-on-error: true
+        run: |
+          vendor/bin/pint --test
+          composer analyse
+
+      - name: Static analysis (JS/TS)
+        id: static_js
+        continue-on-error: true
+        run: |
+          npm run lint
+          npm run types
+
+      - name: Unit tests
+        id: unit
+        continue-on-error: true
+        run: composer test:unit
+
+      - name: Integration tests
+        id: integration
+        continue-on-error: true
+        run: composer test:integration
+
+      - name: System tests
+        id: system
+        continue-on-error: true
+        run: composer test:system
+
+      - name: Acceptance tests
+        id: acceptance
+        continue-on-error: true
+        run: composer test:acceptance
+
+      - name: Frontend tests
+        id: frontend
+        continue-on-error: true
+        run: npx vitest run
+
+      - name: Coverage
+        id: coverage
+        continue-on-error: true
+        run: XDEBUG_MODE=coverage vendor/bin/pest --coverage --min=70
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: |
+            coverage.xml
+            docs/03-evidence/logs
+
+      # --- Required-stage gate: the workflow still fails if any stage failed. ---
+      - name: Stage gate
+        if: always()
+        env:
+          STEPS: ${{ toJSON(steps) }}
+        run: |
+          STAGE_IDS='["db","static_php","static_js","unit","integration","system","acceptance","frontend","coverage"]'
+
+          echo "$STEPS" \
+            | jq -r --argjson ids "$STAGE_IDS" \
+              'to_entries[] | select(.key as $k | $ids | index($k)) | "\(.key)\t\(.value.outcome)"' \
+            | tee stage-results.txt
+
+          {
+            echo "## CI stage results"
+            echo ""
+            echo "| Stage | Outcome |"
+            echo "| --- | --- |"
+            echo "$STEPS" | jq -r --argjson ids "$STAGE_IDS" \
+              'to_entries[] | select(.key as $k | $ids | index($k)) | "| \(.key) | \(.value.outcome) |"'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          failed=$(echo "$STEPS" | jq -r --argjson ids "$STAGE_IDS" \
+            '[to_entries[] | select(.key as $k | $ids | index($k)) | select(.value.outcome != "success")] | length')
+
+          if [ "$failed" -gt 0 ]; then
+            echo "::error::$failed required stage(s) did not succeed (see stage-results.txt)"
+            exit 1
+          fi

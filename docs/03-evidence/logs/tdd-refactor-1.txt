@@ -1,0 +1,62 @@
+
+   PASS  Tests\Unit\ConstraintCheckerTest
+  ✓ it applies the base decision table with dataset "R1 different slots always accepted"
+  ✓ it applies the base decision table with dataset "R2 same slot, distinct rooms and instructors"
+  ✓ it applies the base decision table with dataset "R3 same slot, same instructor, distinct rooms"
+  ✓ it applies the base decision table with dataset "R4 same slot, same room, distinct instructors"
+  ✓ it applies the base decision table with dataset "R5 same slot, same room, same instructor"
+  ✓ it applies the base decision table with dataset "R6 same slot, both instructors null, distinct rooms"
+  ✓ it applies the base decision table with dataset "R7 same slot, one instructor null, distinct rooms"
+  ✓ it is symmetric for every decision-table rule with dataset "accept"
+  ✓ it is symmetric for every decision-table rule with dataset "instructor conflict"
+  ✓ it is symmetric for every decision-table rule with dataset "room conflict"
+  ✓ it checks a candidate against every value already assigned
+  ✓ it rejects two sessions of the same level in the same slot
+  ✓ it accepts sessions of different levels in the same slot
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "both unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "first unknown"
+  ✓ it accepts same-slot sessions when a level is unknown with dataset "second unknown"
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                    0.01s  
+
+   PASS  Tests\Unit\RoomFilterTest
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 24 (below boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 25 (boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 26 (above boundary)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap null (special partition)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap 0 (invalid partition)"
+  ✓ it classifies classroom capacity for Lecture sessions with dataset "lecture cap -1 (invalid partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 1 (minimum valid)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 24 (below boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 25 (boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 26 (above boundary)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap null (special partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap 0 (invalid partition)"
+  ✓ it classifies classroom capacity for Tutorial sessions with dataset "tutorial cap -1 (invalid partition)"
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Classroom')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('ComputerLab')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('PhysicsLab')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Hall')
+  ✓ it only accepts Classroom rooms for Lecture and Tutorial with ('Theater')
+  ✓ it matches Lab rooms by room_type substring with dataset "computer lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "physics lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "biology lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "drawing lab"
+  ✓ it matches Lab rooms by room_type substring with dataset "plain classroom"
+  ✓ it matches Lab rooms by room_type substring with dataset "theater"
+  ✓ it selects the instructor id prefix per session type with dataset "lecture"
+  ✓ it selects the instructor id prefix per session type with dataset "tutorial"
+  ✓ it selects the instructor id prefix per session type with dataset "lab"
+  ✓ it documented legacy behavior: unknown session type follows the Lab branch
+
+   PASS  Tests\Unit\TimetableSolverTest
+  ✓ it finds a conflict-free assignment for a small instance             0.01s  
+  ✓ it returns null when the instance is unsatisfiable
+  ✓ it MRV selects the variable with the smallest remaining domain
+  ✓ it LCV tries the least constraining value first
+  ✓ it forward checking prunes conflicting values and restore puts them back
+
+  Tests:    50 passed (67 assertions)
+  Duration: 0.09s
+

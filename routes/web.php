@@ -20,7 +20,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     })->name('dashboard');
 });
 
-Route::get('/test', [TestController::class, 'index']);
+// Debug endpoint is only exposed on local environments (never in testing/production).
+if (app()->environment('local')) {
+    Route::get('/test', [TestController::class, 'index']);
+}
 
 require __DIR__ . '/settings.php';
 

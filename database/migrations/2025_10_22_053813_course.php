@@ -8,6 +8,11 @@ return new class extends Migration
 {
     public function up(): void
     {
+        // Guard against fresh databases created by 2025_10_22_000001_create_academic_tables
+        if (! Schema::hasTable('courses') || ! Schema::hasColumn('courses', 'field1')) {
+            return;
+        }
+
         // --- Courses ---
         Schema::table('courses', function (Blueprint $table) {
             $table->renameColumn('field1', 'course_id');

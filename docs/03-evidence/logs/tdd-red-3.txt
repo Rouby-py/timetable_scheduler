@@ -1,0 +1,26 @@
+
+   FAIL  Tests\Acceptance\LevelClashAcceptanceTest
+  ⨯ it AT-01: no two sessions of the same level share a time slot       20.76s  
+  ✓ it AT-02: returns success false with a clear message when no soluti… 0.02s  
+  ✓ it AT-03: sessions of different levels may share a slot              0.01s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Acceptance\LevelClashAcceptanceTest > it AT-01: no two sess…   
+  Failed asserting that an object is empty.
+
+  at tests/Acceptance/LevelClashAcceptanceTest.php:25
+     21▕         ->get()
+     22▕         ->groupBy(fn ($row) => $row->level.'|'.$row->day.'|'.$row->start_time)
+     23▕         ->filter(fn ($group) => $group->count() > 1);
+     24▕ 
+  ➜  25▕     expect($clashes)->toBeEmpty();
+     26▕ });
+     27▕ 
+     28▕ it('AT-02: returns success false with a clear message when no solution exists', function () {
+     29▕     $this->seed(AcademicSeeder::class);
+
+  1   tests/Acceptance/LevelClashAcceptanceTest.php:25
+
+
+  Tests:    1 failed, 2 passed (7 assertions)
+  Duration: 20.83s
+
